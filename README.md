@@ -37,9 +37,11 @@ The comparison periods differ in length, sampling effort and detectability can v
 
 ## Team and attribution
 
-- **[Your name]** — [Confirm contribution and GitHub profile]
-- **[Teammate 1]** — [Confirm contribution and GitHub profile]
-- **[Teammate 2]** — [Confirm contribution and GitHub profile]
+- **Shubham Darekar**
+- **Ridhima Lawane**
+- **Mina Kim**
+
+We developed AquaBio Luxembourg together during the 2026 Open Data × Biodiversity Hackathon. The team’s work included preparing freshwater monitoring data, analyzing recorded biodiversity, and presenting the findings through charts and interactive maps.
 
 Thanks to the hackathon organizers and mentors, and to Luxembourg’s Administration de la gestion de l’eau for the monitoring data.
 
