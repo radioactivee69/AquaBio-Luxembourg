@@ -1,0 +1,1247 @@
+species,station_id,period,latitude,longitude,river
+Salmo trutta fario,L107031A01,Historical (2015–2020),49.85521,6.04719,Fél
+Barbatula barbatula,L107032A01,Historical (2015–2020),49.84761,6.03525,Mëchelbaach
+Cottus rhenanus,L107032A01,Historical (2015–2020),49.84761,6.03525,Mëchelbaach
+Lampetra planeri,L107032A01,Historical (2015–2020),49.84761,6.03525,Mëchelbaach
+Phoxinus phoxinus,L107032A01,Historical (2015–2020),49.84761,6.03525,Mëchelbaach
+Salmo trutta fario,L107032A01,Historical (2015–2020),49.84761,6.03525,Mëchelbaach
+Cottus rhenanus,L107032A02,Historical (2015–2020),49.86334,5.99305,Mëchelbaach
+Salmo trutta fario,L107032A02,Historical (2015–2020),49.86334,5.99305,Mëchelbaach
+Barbatula barbatula,L107033A01,Historical (2015–2020),49.83982,5.9928,Turelbach
+Cottus rhenanus,L107033A01,Historical (2015–2020),49.83982,5.9928,Turelbach
+Lampetra planeri,L107033A01,Historical (2015–2020),49.83982,5.9928,Turelbach
+Salmo trutta fario,L107033A01,Historical (2015–2020),49.83982,5.9928,Turelbach
+Barbatula barbatula,L107033A01-1,Historical (2015–2020),49.84691,5.9865274,Turelbach
+Cottus rhenanus,L107033A01-1,Historical (2015–2020),49.84691,5.9865274,Turelbach
+Gobio gobio,L107033A01-1,Historical (2015–2020),49.84691,5.9865274,Turelbach
+Lampetra planeri,L107033A01-1,Historical (2015–2020),49.84691,5.9865274,Turelbach
+Salmo trutta fario,L107033A01-1,Historical (2015–2020),49.84691,5.9865274,Turelbach
+Alburnoides bipunctatus,L110030A11-1,Historical (2015–2020),49.95157,6.01649,Wiltz
+Barbatula barbatula,L110030A11-1,Historical (2015–2020),49.95157,6.01649,Wiltz
+Barbus barbus,L110030A11-1,Historical (2015–2020),49.95157,6.01649,Wiltz
+Cottus rhenanus,L110030A11-1,Historical (2015–2020),49.95157,6.01649,Wiltz
+Gobio gobio,L110030A11-1,Historical (2015–2020),49.95157,6.01649,Wiltz
+Phoxinus phoxinus,L110030A11-1,Historical (2015–2020),49.95157,6.01649,Wiltz
+Salmo trutta fario,L110030A11-1,Historical (2015–2020),49.95157,6.01649,Wiltz
+Squalius cephalus,L110030A11-1,Historical (2015–2020),49.95157,6.01649,Wiltz
+Thymallus thymallus,L110030A11-1,Historical (2015–2020),49.95157,6.01649,Wiltz
+Alburnoides bipunctatus,L110030A12,Historical (2015–2020),49.92391,6.04933,Wiltz
+Barbatula barbatula,L110030A12,Historical (2015–2020),49.92391,6.04933,Wiltz
+Barbus barbus,L110030A12,Historical (2015–2020),49.92391,6.04933,Wiltz
+Chondrostoma nasus,L110030A12,Historical (2015–2020),49.92391,6.04933,Wiltz
+Cottus rhenanus,L110030A12,Historical (2015–2020),49.92391,6.04933,Wiltz
+Gobio gobio,L110030A12,Historical (2015–2020),49.92391,6.04933,Wiltz
+Lampetra planeri,L110030A12,Historical (2015–2020),49.92391,6.04933,Wiltz
+Phoxinus phoxinus,L110030A12,Historical (2015–2020),49.92391,6.04933,Wiltz
+Salmo trutta fario,L110030A12,Historical (2015–2020),49.92391,6.04933,Wiltz
+Squalius cephalus,L110030A12,Historical (2015–2020),49.92391,6.04933,Wiltz
+Thymallus thymallus,L110030A12,Historical (2015–2020),49.92391,6.04933,Wiltz
+Barbatula barbatula,L110031A02,Historical (2015–2020),49.96821,5.972315,Kirel
+Cottus rhenanus,L110031A02,Historical (2015–2020),49.96821,5.972315,Kirel
+Gobio gobio,L110031A02,Historical (2015–2020),49.96821,5.972315,Kirel
+Phoxinus phoxinus,L110031A02,Historical (2015–2020),49.96821,5.972315,Kirel
+Salmo trutta fario,L110031A02,Historical (2015–2020),49.96821,5.972315,Kirel
+Cottus rhenanus,L110031A03,Historical (2015–2020),49.99898,5.96446,Kirel
+Salmo trutta fario,L110031A03,Historical (2015–2020),49.99898,5.96446,Kirel
+Cottus rhenanus,L110032A01,Historical (2015–2020),49.99808,5.96392,Tettelbaach
+Salmo trutta fario,L110032A01,Historical (2015–2020),49.99808,5.96392,Tettelbaach
+Cottus rhenanus,L110033A01-1,Historical (2015–2020),49.98594,5.9305124,Himmelbaach / Nirterbach
+Salmo trutta fario,L110033A01-1,Historical (2015–2020),49.98594,5.9305124,Himmelbaach / Nirterbach
+Barbatula barbatula,L110033A02,Historical (2015–2020),49.96427,5.96725,Himmelbaach
+Cottus rhenanus,L110033A02,Historical (2015–2020),49.96427,5.96725,Himmelbaach
+Lampetra planeri,L110033A02,Historical (2015–2020),49.96427,5.96725,Himmelbaach
+Phoxinus phoxinus,L110033A02,Historical (2015–2020),49.96427,5.96725,Himmelbaach
+Salmo trutta fario,L110033A02,Historical (2015–2020),49.96427,5.96725,Himmelbaach
+Squalius cephalus,L110033A02,Historical (2015–2020),49.96427,5.96725,Himmelbaach
+Cottus rhenanus,L110034A01,Historical (2015–2020),50.00396,5.83953,Wemperbach
+Lampetra planeri,L110034A01,Historical (2015–2020),50.00396,5.83953,Wemperbach
+Salmo trutta fario,L110034A01,Historical (2015–2020),50.00396,5.83953,Wemperbach
+Alburnoides bipunctatus,L110040A02-1,Historical (2015–2020),50.0954,6.01644,Woltz
+Barbatula barbatula,L110040A02-1,Historical (2015–2020),50.0954,6.01644,Woltz
+Cottus rhenanus,L110040A02-1,Historical (2015–2020),50.0954,6.01644,Woltz
+Gobio gobio,L110040A02-1,Historical (2015–2020),50.0954,6.01644,Woltz
+Lampetra planeri,L110040A02-1,Historical (2015–2020),50.0954,6.01644,Woltz
+Phoxinus phoxinus,L110040A02-1,Historical (2015–2020),50.0954,6.01644,Woltz
+Rutilus rutilus,L110040A02-1,Historical (2015–2020),50.0954,6.01644,Woltz
+Salmo trutta fario,L110040A02-1,Historical (2015–2020),50.0954,6.01644,Woltz
+Squalius cephalus,L110040A02-1,Historical (2015–2020),50.0954,6.01644,Woltz
+Thymallus thymallus,L110040A02-1,Historical (2015–2020),50.0954,6.01644,Woltz
+Alburnoides bipunctatus,L110040A08-2,Historical (2015–2020),49.954323,6.024274,Clerve
+Barbatula barbatula,L110040A08-2,Historical (2015–2020),49.954323,6.024274,Clerve
+Barbus barbus,L110040A08-2,Historical (2015–2020),49.954323,6.024274,Clerve
+Cottus rhenanus,L110040A08-2,Historical (2015–2020),49.954323,6.024274,Clerve
+Gobio gobio,L110040A08-2,Historical (2015–2020),49.954323,6.024274,Clerve
+Phoxinus phoxinus,L110040A08-2,Historical (2015–2020),49.954323,6.024274,Clerve
+Salmo trutta fario,L110040A08-2,Historical (2015–2020),49.954323,6.024274,Clerve
+Squalius cephalus,L110040A08-2,Historical (2015–2020),49.954323,6.024274,Clerve
+Cottus rhenanus,L110041A01-1,Historical (2015–2020),50.00957,6.02653,Pëntsch
+Salmo trutta fario,L110041A01-1,Historical (2015–2020),50.00957,6.02653,Pëntsch
+Barbatula barbatula,L110042A01,Historical (2015–2020),50.01657,6.00939,Irbich
+Cottus rhenanus,L110042A01,Historical (2015–2020),50.01657,6.00939,Irbich
+Phoxinus phoxinus,L110042A01,Historical (2015–2020),50.01657,6.00939,Irbich
+Salmo trutta fario,L110042A01,Historical (2015–2020),50.01657,6.00939,Irbich
+Alburnoides bipunctatus,L112010A01-1,Historical (2015–2020),49.86806,5.77355,Sûre
+Barbatula barbatula,L112010A01-1,Historical (2015–2020),49.86806,5.77355,Sûre
+Barbus barbus,L112010A01-1,Historical (2015–2020),49.86806,5.77355,Sûre
+Chondrostoma nasus,L112010A01-1,Historical (2015–2020),49.86806,5.77355,Sûre
+Cottus rhenanus,L112010A01-1,Historical (2015–2020),49.86806,5.77355,Sûre
+Gobio gobio,L112010A01-1,Historical (2015–2020),49.86806,5.77355,Sûre
+Lampetra planeri,L112010A01-1,Historical (2015–2020),49.86806,5.77355,Sûre
+Leuciscus leuciscus,L112010A01-1,Historical (2015–2020),49.86806,5.77355,Sûre
+Phoxinus phoxinus,L112010A01-1,Historical (2015–2020),49.86806,5.77355,Sûre
+Salmo trutta fario,L112010A01-1,Historical (2015–2020),49.86806,5.77355,Sûre
+Squalius cephalus,L112010A01-1,Historical (2015–2020),49.86806,5.77355,Sûre
+Thymallus thymallus,L112010A01-1,Historical (2015–2020),49.86806,5.77355,Sûre
+Alburnoides bipunctatus,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Barbatula barbatula,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Barbus barbus,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Chondrostoma nasus,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Cottus rhenanus,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Cyprinus carpio,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Gasterosteus aculeatus,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Gobio gobio,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Leuciscus leuciscus,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Phoxinus phoxinus,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Salmo trutta fario,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Squalius cephalus,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Thymallus thymallus,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Tinca tinca,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Alburnoides bipunctatus,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Barbatula barbatula,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Barbus barbus,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Carassius sp.,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Chondrostoma nasus,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Cottus rhenanus,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Gasterosteus aculeatus,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Gobio gobio,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Leuciscus leuciscus,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Phoxinus phoxinus,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Proterorhinus semilunaris,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Rhodeus amarus,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Salmo trutta fario,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Squalius cephalus,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Thymallus thymallus,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Cottus rhenanus,L112011A01,Historical (2015–2020),49.9347,6.06806,Schlenner
+Salmo trutta fario,L112011A01,Historical (2015–2020),49.9347,6.06806,Schlenner
+Cottus rhenanus,L112012A01,Historical (2015–2020),49.90561,5.95397,Schlirbech
+Salmo trutta fario,L112012A01,Historical (2015–2020),49.90561,5.95397,Schlirbech
+Anguilla anguilla,L112013A01,Historical (2015–2020),49.84771,6.03524,Dirbech
+Perca fluviatilis,L112013A01,Historical (2015–2020),49.84771,6.03524,Dirbech
+Salmo trutta fario,L112013A01,Historical (2015–2020),49.84771,6.03524,Dirbech
+Barbatula barbatula,L112014A02,Historical (2015–2020),49.88834,5.88639,Ningserbach / Ueschdreferbach
+Phoxinus phoxinus,L112014A02,Historical (2015–2020),49.88834,5.88639,Ningserbach / Ueschdreferbach
+Salmo trutta fario,L112014A02,Historical (2015–2020),49.88834,5.88639,Ningserbach / Ueschdreferbach
+Cottus rhenanus,L112015A01-1,Historical (2015–2020),49.92954,5.84378,Béiwenerbach
+Salmo trutta fario,L112015A01-1,Historical (2015–2020),49.92954,5.84378,Béiwenerbach
+Scardinius erythrophthalmus,L112015A01-1,Historical (2015–2020),49.92954,5.84378,Béiwenerbach
+Alburnoides bipunctatus,L112018A01,Historical (2015–2020),49.87636,5.78306,Syrbaach
+Barbatula barbatula,L112018A01,Historical (2015–2020),49.87636,5.78306,Syrbaach
+Cottus rhenanus,L112018A01,Historical (2015–2020),49.87636,5.78306,Syrbaach
+Gobio gobio,L112018A01,Historical (2015–2020),49.87636,5.78306,Syrbaach
+Phoxinus phoxinus,L112018A01,Historical (2015–2020),49.87636,5.78306,Syrbaach
+Salmo trutta fario,L112018A01,Historical (2015–2020),49.87636,5.78306,Syrbaach
+Salmo trutta fario,L140030A01-1,Historical (2015–2020),49.91895,6.11653,Blees
+Barbatula barbatula,L140030A07,Historical (2015–2020),49.872868,6.1891575,Blees
+Cottus rhenanus,L140030A07,Historical (2015–2020),49.872868,6.1891575,Blees
+Salmo trutta fario,L140030A07,Historical (2015–2020),49.872868,6.1891575,Blees
+Cottus rhenanus,L140031A01-2,Historical (2015–2020),49.92642,6.16267,Tandelerbach / Houschterbach
+Salmo trutta fario,L140031A01-2,Historical (2015–2020),49.92642,6.16267,Tandelerbach / Houschterbach
+Salmo trutta fario,L140032A01,Historical (2015–2020),49.92592,6.1170325,Stool
+Barbatula barbatula,L140033A01,Historical (2015–2020),49.86412,6.17704,Tirelbaach
+Cottus rhenanus,L140033A01,Historical (2015–2020),49.86412,6.17704,Tirelbaach
+Salmo trutta fario,L140033A01,Historical (2015–2020),49.86412,6.17704,Tirelbaach
+Barbatula barbatula,L100011A09,Historical (2015–2020),49.57366,6.1555443,Alzette
+Gasterosteus aculeatus,L100011A09,Historical (2015–2020),49.57366,6.1555443,Alzette
+Gobio gobio,L100011A09,Historical (2015–2020),49.57366,6.1555443,Alzette
+Leuciscus leuciscus,L100011A09,Historical (2015–2020),49.57366,6.1555443,Alzette
+Phoxinus phoxinus,L100011A09,Historical (2015–2020),49.57366,6.1555443,Alzette
+Rutilus rutilus,L100011A09,Historical (2015–2020),49.57366,6.1555443,Alzette
+Squalius cephalus,L100011A09,Historical (2015–2020),49.57366,6.1555443,Alzette
+Barbatula barbatula,L100011A12A,Historical (2015–2020),49.62078,6.13219,Alzette
+Gasterosteus aculeatus,L100011A12A,Historical (2015–2020),49.62078,6.13219,Alzette
+Gobio gobio,L100011A12A,Historical (2015–2020),49.62078,6.13219,Alzette
+Phoxinus phoxinus,L100011A12A,Historical (2015–2020),49.62078,6.13219,Alzette
+Rutilus rutilus,L100011A12A,Historical (2015–2020),49.62078,6.13219,Alzette
+Squalius cephalus,L100011A12A,Historical (2015–2020),49.62078,6.13219,Alzette
+Barbatula barbatula,L100011A16-1,Historical (2015–2020),49.74706,6.1082163,Alzette
+Cottus rhenanus,L100011A16-1,Historical (2015–2020),49.74706,6.1082163,Alzette
+Gasterosteus aculeatus,L100011A16-1,Historical (2015–2020),49.74706,6.1082163,Alzette
+Gobio gobio,L100011A16-1,Historical (2015–2020),49.74706,6.1082163,Alzette
+Neogobius melanostomus,L100011A16-1,Historical (2015–2020),49.74706,6.1082163,Alzette
+Phoxinus phoxinus,L100011A16-1,Historical (2015–2020),49.74706,6.1082163,Alzette
+Pseudorasbora parva,L100011A16-1,Historical (2015–2020),49.74706,6.1082163,Alzette
+Squalius cephalus,L100011A16-1,Historical (2015–2020),49.74706,6.1082163,Alzette
+Barbatula barbatula,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Barbus barbus,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Cottus rhenanus,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Leuciscus leuciscus,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Phoxinus phoxinus,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Salmo trutta fario,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Squalius cephalus,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Thymallus thymallus,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Alburnoides bipunctatus,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Barbatula barbatula,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Barbus barbus,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Cottus rhenanus,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Gobio gobio,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Phoxinus phoxinus,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Salmo trutta fario,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Squalius cephalus,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Thymallus thymallus,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Barbatula barbatula,L101030A09,Historical (2015–2020),49.5221,6.03625,Mess
+Gasterosteus aculeatus,L101030A09,Historical (2015–2020),49.5221,6.03625,Mess
+Gobio gobio,L101030A09,Historical (2015–2020),49.5221,6.03625,Mess
+Perca fluviatilis,L101030A09,Historical (2015–2020),49.5221,6.03625,Mess
+Squalius cephalus,L101030A09,Historical (2015–2020),49.5221,6.03625,Mess
+Gasterosteus aculeatus,L102030A04,Historical (2015–2020),49.51218,6.0635,Kaylbach
+Barbatula barbatula,L103030A06,Historical (2015–2020),49.51497,6.09705,Düdelingerbach
+Gasterosteus aculeatus,L103030A06,Historical (2015–2020),49.51497,6.09705,Düdelingerbach
+Gobio gobio,L103030A06,Historical (2015–2020),49.51497,6.09705,Düdelingerbach
+Perca fluviatilis,L103030A06,Historical (2015–2020),49.51497,6.09705,Düdelingerbach
+Rutilus rutilus,L103030A06,Historical (2015–2020),49.51497,6.09705,Düdelingerbach
+Scardinius erythrophthalmus,L103030A06,Historical (2015–2020),49.51497,6.09705,Düdelingerbach
+Barbatula barbatula,L104030A11,Historical (2015–2020),49.74475,6.10364,Mamer
+Cottus rhenanus,L104030A11,Historical (2015–2020),49.74475,6.10364,Mamer
+Gobio gobio,L104030A11,Historical (2015–2020),49.74475,6.10364,Mamer
+Phoxinus phoxinus,L104030A11,Historical (2015–2020),49.74475,6.10364,Mamer
+Salmo trutta fario,L104030A11,Historical (2015–2020),49.74475,6.10364,Mamer
+Thymallus thymallus,L104030A11,Historical (2015–2020),49.74475,6.10364,Mamer
+Barbatula barbatula,L104031A01,Historical (2015–2020),49.62778,6.02467,Faulbaach
+Gasterosteus aculeatus,L104031A01,Historical (2015–2020),49.62778,6.02467,Faulbaach
+Barbatula barbatula,L104032A01,Historical (2015–2020),49.64184,6.04349,Kielbaach
+Cottus rhenanus,L104032A01,Historical (2015–2020),49.64184,6.04349,Kielbaach
+Alburnoides bipunctatus,L105030A12-1,Historical (2015–2020),49.75135,6.10174,Eisch
+Barbatula barbatula,L105030A12-1,Historical (2015–2020),49.75135,6.10174,Eisch
+Barbus barbus,L105030A12-1,Historical (2015–2020),49.75135,6.10174,Eisch
+Cottus rhenanus,L105030A12-1,Historical (2015–2020),49.75135,6.10174,Eisch
+Gobio gobio,L105030A12-1,Historical (2015–2020),49.75135,6.10174,Eisch
+Lampetra planeri,L105030A12-1,Historical (2015–2020),49.75135,6.10174,Eisch
+Leuciscus leuciscus,L105030A12-1,Historical (2015–2020),49.75135,6.10174,Eisch
+Phoxinus phoxinus,L105030A12-1,Historical (2015–2020),49.75135,6.10174,Eisch
+Pseudorasbora parva,L105030A12-1,Historical (2015–2020),49.75135,6.10174,Eisch
+Salmo trutta fario,L105030A12-1,Historical (2015–2020),49.75135,6.10174,Eisch
+Salvelinus umbla,L105030A12-1,Historical (2015–2020),49.75135,6.10174,Eisch
+Squalius cephalus,L105030A12-1,Historical (2015–2020),49.75135,6.10174,Eisch
+Thymallus thymallus,L105030A12-1,Historical (2015–2020),49.75135,6.10174,Eisch
+Barbatula barbatula,L105031A01,Historical (2015–2020),49.64689,5.93034,Kolerbaach
+Carassius sp.,L105031A01,Historical (2015–2020),49.64689,5.93034,Kolerbaach
+Gasterosteus aculeatus,L105031A01,Historical (2015–2020),49.64689,5.93034,Kolerbaach
+Gobio gobio,L105031A01,Historical (2015–2020),49.64689,5.93034,Kolerbaach
+Phoxinus phoxinus,L105031A01,Historical (2015–2020),49.64689,5.93034,Kolerbaach
+Barbatula barbatula,L105530A03,Historical (2015–2020),49.79799,6.13625,Schrondweilerbaach
+Cottus rhenanus,L105530A03,Historical (2015–2020),49.79799,6.13625,Schrondweilerbaach
+Phoxinus phoxinus,L105530A03,Historical (2015–2020),49.79799,6.13625,Schrondweilerbaach
+Salmo trutta fario,L105530A03,Historical (2015–2020),49.79799,6.13625,Schrondweilerbaach
+Barbatula barbatula,L106030A02-2,Historical (2015–2020),49.76229,5.88045,Attert
+Cottus rhenanus,L106030A02-2,Historical (2015–2020),49.76229,5.88045,Attert
+Lampetra planeri,L106030A02-2,Historical (2015–2020),49.76229,5.88045,Attert
+Oncorhynchus mykiss,L106030A02-2,Historical (2015–2020),49.76229,5.88045,Attert
+Phoxinus phoxinus,L106030A02-2,Historical (2015–2020),49.76229,5.88045,Attert
+Salmo trutta fario,L106030A02-2,Historical (2015–2020),49.76229,5.88045,Attert
+Thymallus thymallus,L106030A02-2,Historical (2015–2020),49.76229,5.88045,Attert
+Alburnoides bipunctatus,L106030A12,Historical (2015–2020),49.81183,6.0924377,Attert
+Barbatula barbatula,L106030A12,Historical (2015–2020),49.81183,6.0924377,Attert
+Barbus barbus,L106030A12,Historical (2015–2020),49.81183,6.0924377,Attert
+Carassius sp.,L106030A12,Historical (2015–2020),49.81183,6.0924377,Attert
+Cottus rhenanus,L106030A12,Historical (2015–2020),49.81183,6.0924377,Attert
+Gobio gobio,L106030A12,Historical (2015–2020),49.81183,6.0924377,Attert
+Leuciscus leuciscus,L106030A12,Historical (2015–2020),49.81183,6.0924377,Attert
+Phoxinus phoxinus,L106030A12,Historical (2015–2020),49.81183,6.0924377,Attert
+Salmo trutta fario,L106030A12,Historical (2015–2020),49.81183,6.0924377,Attert
+Squalius cephalus,L106030A12,Historical (2015–2020),49.81183,6.0924377,Attert
+Thymallus thymallus,L106030A12,Historical (2015–2020),49.81183,6.0924377,Attert
+Barbatula barbatula,L106031A01,Historical (2015–2020),49.78097,6.02495,Viichtbaach
+Cottus rhenanus,L106031A01,Historical (2015–2020),49.78097,6.02495,Viichtbaach
+Phoxinus phoxinus,L106031A01,Historical (2015–2020),49.78097,6.02495,Viichtbaach
+Barbatula barbatula,L106032A01,Historical (2015–2020),49.77482,6.01094,Aeschbach
+Cottus rhenanus,L106032A01,Historical (2015–2020),49.77482,6.01094,Aeschbach
+Phoxinus phoxinus,L106032A01,Historical (2015–2020),49.77482,6.01094,Aeschbach
+Salmo trutta fario,L106032A01,Historical (2015–2020),49.77482,6.01094,Aeschbach
+Barbatula barbatula,L106033A01-1,Historical (2015–2020),49.76367,5.97668,Schwebach
+Cottus rhenanus,L106033A01-1,Historical (2015–2020),49.76367,5.97668,Schwebach
+Salmo trutta fario,L106033A01-1,Historical (2015–2020),49.76367,5.97668,Schwebach
+Salmo trutta fario,L106034A01,Historical (2015–2020),49.81855,5.94423,Beschruederbaach
+Cottus rhenanus,L106034A01-2,Historical (2015–2020),49.82664,5.93293,Beschruederbaach
+Salmo trutta fario,L106034A01-2,Historical (2015–2020),49.82664,5.93293,Beschruederbaach
+Barbatula barbatula,L106035A01,Historical (2015–2020),49.77855,5.9351,Roudbach
+Cottus rhenanus,L106035A01,Historical (2015–2020),49.77855,5.9351,Roudbach
+Lampetra planeri,L106035A01,Historical (2015–2020),49.77855,5.9351,Roudbach
+Phoxinus phoxinus,L106035A01,Historical (2015–2020),49.77855,5.9351,Roudbach
+Salmo trutta fario,L106035A01,Historical (2015–2020),49.77855,5.9351,Roudbach
+Barbatula barbatula,L106036A01,Historical (2015–2020),49.76484,5.91692,Pall
+Cottus rhenanus,L106036A01,Historical (2015–2020),49.76484,5.91692,Pall
+Gasterosteus aculeatus,L106036A01,Historical (2015–2020),49.76484,5.91692,Pall
+Gobio gobio,L106036A01,Historical (2015–2020),49.76484,5.91692,Pall
+Phoxinus phoxinus,L106036A01,Historical (2015–2020),49.76484,5.91692,Pall
+Salmo trutta fario,L106036A01,Historical (2015–2020),49.76484,5.91692,Pall
+Cottus rhenanus,L106037A01,Historical (2015–2020),49.76517,5.88071,Fräsbach
+Salmo trutta fario,L106037A01,Historical (2015–2020),49.76517,5.88071,Fräsbach
+Barbatula barbatula,L106038A01,Historical (2015–2020),49.75178,5.8266,Koulbich
+Cottus rhenanus,L106038A01,Historical (2015–2020),49.75178,5.8266,Koulbich
+Phoxinus phoxinus,L106038A01,Historical (2015–2020),49.75178,5.8266,Koulbich
+Salmo trutta fario,L106038A01,Historical (2015–2020),49.75178,5.8266,Koulbich
+Cottus rhenanus,L106038A02,Historical (2015–2020),49.79818,5.81005,Koulbich
+Salmo trutta fario,L106038A02,Historical (2015–2020),49.79818,5.81005,Koulbich
+Salmo trutta fario,L106039A01,Historical (2015–2020),49.80844,5.78365,Rebich/Nouthemerbach
+Salmo trutta fario,L106057A01,Historical (2015–2020),49.80952,5.90583,Hueschterbaach
+Gasterosteus aculeatus,L108030A01,Historical (2015–2020),49.59954,6.10546,Merlerbaach
+Gasterosteus aculeatus,L108031A01,Historical (2015–2020),49.5906,6.10604,Zéisséngerbaach
+Barbatula barbatula,L108032A01,Historical (2015–2020),49.59932,6.06886,Grouf
+Gasterosteus aculeatus,L108032A01,Historical (2015–2020),49.59932,6.06886,Grouf
+Barbatula barbatula,L109011A01,Historical (2015–2020),49.53435,6.1130075,Bibeschbach
+Gasterosteus aculeatus,L109011A01,Historical (2015–2020),49.53435,6.1130075,Bibeschbach
+Barbatula barbatula,L109012A01,Historical (2015–2020),49.54775,6.01141,Pissbaach/Klausbaach
+Cyprinus carpio,L109012A01,Historical (2015–2020),49.54775,6.01141,Pissbaach/Klausbaach
+Gasterosteus aculeatus,L109012A01,Historical (2015–2020),49.54775,6.01141,Pissbaach/Klausbaach
+Gobio gobio,L109012A01,Historical (2015–2020),49.54775,6.01141,Pissbaach/Klausbaach
+Perca fluviatilis,L109012A01,Historical (2015–2020),49.54775,6.01141,Pissbaach/Klausbaach
+Rutilus rutilus,L109012A01,Historical (2015–2020),49.54775,6.01141,Pissbaach/Klausbaach
+Scardinius erythrophthalmus,L109012A01,Historical (2015–2020),49.54775,6.01141,Pissbaach/Klausbaach
+Squalius cephalus,L109012A01,Historical (2015–2020),49.54775,6.01141,Pissbaach/Klausbaach
+Alburnoides bipunctatus,L122020A01,Historical (2015–2020),50.13501,6.13771,Our
+Barbus barbus,L122020A01,Historical (2015–2020),50.13501,6.13771,Our
+Chondrostoma nasus,L122020A01,Historical (2015–2020),50.13501,6.13771,Our
+Cottus rhenanus,L122020A01,Historical (2015–2020),50.13501,6.13771,Our
+Gobio gobio,L122020A01,Historical (2015–2020),50.13501,6.13771,Our
+Phoxinus phoxinus,L122020A01,Historical (2015–2020),50.13501,6.13771,Our
+Salmo trutta fario,L122020A01,Historical (2015–2020),50.13501,6.13771,Our
+Squalius cephalus,L122020A01,Historical (2015–2020),50.13501,6.13771,Our
+Thymallus thymallus,L122020A01,Historical (2015–2020),50.13501,6.13771,Our
+Alburnoides bipunctatus,L122020A01-2,Historical (2015–2020),50.10286,6.12977,Our
+Barbatula barbatula,L122020A01-2,Historical (2015–2020),50.10286,6.12977,Our
+Barbus barbus,L122020A01-2,Historical (2015–2020),50.10286,6.12977,Our
+Chondrostoma nasus,L122020A01-2,Historical (2015–2020),50.10286,6.12977,Our
+Cottus rhenanus,L122020A01-2,Historical (2015–2020),50.10286,6.12977,Our
+Gasterosteus aculeatus,L122020A01-2,Historical (2015–2020),50.10286,6.12977,Our
+Gobio gobio,L122020A01-2,Historical (2015–2020),50.10286,6.12977,Our
+Leuciscus leuciscus,L122020A01-2,Historical (2015–2020),50.10286,6.12977,Our
+Rutilus rutilus,L122020A01-2,Historical (2015–2020),50.10286,6.12977,Our
+Salmo trutta fario,L122020A01-2,Historical (2015–2020),50.10286,6.12977,Our
+Squalius cephalus,L122020A01-2,Historical (2015–2020),50.10286,6.12977,Our
+Alburnoides bipunctatus,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Barbatula barbatula,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Barbus barbus,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Chondrostoma nasus,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Cottus rhenanus,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Gobio gobio,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Lampetra planeri,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Leuciscus leuciscus,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Phoxinus phoxinus,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Rhodeus amarus,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Salmo trutta fario,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Squalius cephalus,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Thymallus thymallus,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Alburnoides bipunctatus,L122020A07-2,Historical (2015–2020),49.87694,6.28448,Our
+Barbus barbus,L122020A07-2,Historical (2015–2020),49.87694,6.28448,Our
+Chondrostoma nasus,L122020A07-2,Historical (2015–2020),49.87694,6.28448,Our
+Cottus rhenanus,L122020A07-2,Historical (2015–2020),49.87694,6.28448,Our
+Gobio gobio,L122020A07-2,Historical (2015–2020),49.87694,6.28448,Our
+Phoxinus phoxinus,L122020A07-2,Historical (2015–2020),49.87694,6.28448,Our
+Salmo trutta fario,L122020A07-2,Historical (2015–2020),49.87694,6.28448,Our
+Squalius cephalus,L122020A07-2,Historical (2015–2020),49.87694,6.28448,Our
+Thymallus thymallus,L122020A07-2,Historical (2015–2020),49.87694,6.28448,Our
+Barbatula barbatula,L141030A13-1,Historical (2015–2020),49.86252,6.26569,Ernz Blanche
+Cottus rhenanus,L141030A13-1,Historical (2015–2020),49.86252,6.26569,Ernz Blanche
+Salmo trutta fario,L141030A13-1,Historical (2015–2020),49.86252,6.26569,Ernz Blanche
+Gasterosteus aculeatus,L144030A03,Historical (2015–2020),49.70129,6.26024,Ernz Noire
+Cottus rhenanus,L144030A09-1,Historical (2015–2020),49.82967,6.32974,Ernz Noire
+Salmo trutta fario,L144030A09-1,Historical (2015–2020),49.82967,6.32974,Ernz Noire
+Cottus rhenanus,L144032A01-1,Historical (2015–2020),49.78817,6.31722,Consdreferbach
+Salmo trutta fario,L144032A01-1,Historical (2015–2020),49.78817,6.31722,Consdreferbach
+Cottus rhenanus,L145030A01-1,Historical (2015–2020),49.79894,6.3903,Lauterbuererbach
+Salmo trutta fario,L145030A01-1,Historical (2015–2020),49.79894,6.3903,Lauterbuererbach
+Barbatula barbatula,L146030A01,Historical (2015–2020),49.80832,6.42856,Alewerbaach/ Osweilerbach
+Gasterosteus aculeatus,L146030A01,Historical (2015–2020),49.80832,6.42856,Alewerbaach/ Osweilerbach
+Salmo trutta fario,L146030A01,Historical (2015–2020),49.80832,6.42856,Alewerbaach/ Osweilerbach
+Barbatula barbatula,L147030A01,Historical (2015–2020),49.77198,6.51105,Girsterbach
+Cottus rhenanus,L147030A01,Historical (2015–2020),49.77198,6.51105,Girsterbach
+Phoxinus phoxinus,L147030A01,Historical (2015–2020),49.77198,6.51105,Girsterbach
+Salmo trutta fario,L147030A01,Historical (2015–2020),49.77198,6.51105,Girsterbach
+Salmo trutta fario,L148030A01,Historical (2015–2020),49.72291,6.48452,Sernigerbach
+Barbatula barbatula,L200031A01,Historical (2015–2020),49.52385,6.22092,Briedemsbach
+Cottus rhenanus,L200031A01,Historical (2015–2020),49.52385,6.22092,Briedemsbach
+Gasterosteus aculeatus,L200031A01,Historical (2015–2020),49.52385,6.22092,Briedemsbach
+Cottus rhenanus,L201030A06,Historical (2015–2020),49.60473,6.37984,Lenningerbach
+Salmo trutta fario,L201030A06,Historical (2015–2020),49.60473,6.37984,Lenningerbach
+Barbatula barbatula,L201031A01,Historical (2015–2020),49.61062,6.37552,Gouschtengerbach
+Salmo trutta fario,L201031A01,Historical (2015–2020),49.61062,6.37552,Gouschtengerbach
+Anguilla anguilla,L202030A12,Historical (2015–2020),49.70244,6.47355,Syr
+Barbatula barbatula,L202030A12,Historical (2015–2020),49.70244,6.47355,Syr
+Gobio gobio,L202030A12,Historical (2015–2020),49.70244,6.47355,Syr
+Phoxinus phoxinus,L202030A12,Historical (2015–2020),49.70244,6.47355,Syr
+Salmo trutta fario,L202030A12,Historical (2015–2020),49.70244,6.47355,Syr
+Squalius cephalus,L202030A12,Historical (2015–2020),49.70244,6.47355,Syr
+Barbatula barbatula,L202036A01,Historical (2015–2020),49.69462,6.38478,Fluessweilerbaach
+Cottus rhenanus,L202036A01,Historical (2015–2020),49.69462,6.38478,Fluessweilerbaach
+Gasterosteus aculeatus,L202036A01,Historical (2015–2020),49.69462,6.38478,Fluessweilerbaach
+Phoxinus phoxinus,L202036A01,Historical (2015–2020),49.69462,6.38478,Fluessweilerbaach
+Barbatula barbatula,L202037A01-2,Historical (2015–2020),49.680115,6.3118443,Roudemerbaach
+Cottus rhenanus,L202037A01-2,Historical (2015–2020),49.680115,6.3118443,Roudemerbaach
+Phoxinus phoxinus,L202037A01-2,Historical (2015–2020),49.680115,6.3118443,Roudemerbaach
+Salmo trutta fario,L202037A01-2,Historical (2015–2020),49.680115,6.3118443,Roudemerbaach
+Cottus rhenanus,L203031A01-1,Historical (2015–2020),49.55325,6.330694,Ierpeldengerbach
+Barbatula barbatula,L300030A05-1,Historical (2015–2020),49.55687,5.8553867,Chiers
+Gasterosteus aculeatus,L300030A05-1,Historical (2015–2020),49.55687,5.8553867,Chiers
+Barbatula barbatula,L300031A02,Historical (2015–2020),49.56191,5.896709,Mierbech
+Gasterosteus aculeatus,L300031A02,Historical (2015–2020),49.56191,5.896709,Mierbech
+Salmo trutta fario,L300031A02,Historical (2015–2020),49.56191,5.896709,Mierbech
+Gasterosteus aculeatus,L300032A01,Historical (2015–2020),49.52676,5.83452,Reierbaach
+Salmo trutta fario,L300032A01,Historical (2015–2020),49.52676,5.83452,Reierbaach
+Alburnoides bipunctatus,L107030A09,Historical (2015–2020),49.8601,6.08006,Wark
+Barbatula barbatula,L107030A09,Historical (2015–2020),49.8601,6.08006,Wark
+Cottus rhenanus,L107030A09,Historical (2015–2020),49.8601,6.08006,Wark
+Gobio gobio,L107030A09,Historical (2015–2020),49.8601,6.08006,Wark
+Phoxinus phoxinus,L107030A09,Historical (2015–2020),49.8601,6.08006,Wark
+Salmo trutta fario,L107030A09,Historical (2015–2020),49.8601,6.08006,Wark
+Barbatula barbatula,L107031A01,Historical (2015–2020),49.85521,6.04719,Fél
+Cottus rhenanus,L107031A01,Historical (2015–2020),49.85521,6.04719,Fél
+Phoxinus phoxinus,L107031A01,Historical (2015–2020),49.85521,6.04719,Fél
+Phoxinus phoxinus,L107033A01-1,Historical (2015–2020),49.84691,5.9865274,Turelbach
+Scardinius erythrophthalmus,L107033A01-1,Historical (2015–2020),49.84691,5.9865274,Turelbach
+Barbatula barbatula,L110030A01,Historical (2015–2020),50.00384,5.83946,Wiltz
+Cottus rhenanus,L110030A01,Historical (2015–2020),50.00384,5.83946,Wiltz
+Gobio gobio,L110030A01,Historical (2015–2020),50.00384,5.83946,Wiltz
+Phoxinus phoxinus,L110030A01,Historical (2015–2020),50.00384,5.83946,Wiltz
+Salmo trutta fario,L110030A01,Historical (2015–2020),50.00384,5.83946,Wiltz
+Alburnoides bipunctatus,L110031A02,Historical (2015–2020),49.96821,5.972315,Kirel
+Barbatula barbatula,L110031A03,Historical (2015–2020),49.99898,5.96446,Kirel
+Lampetra planeri,L110031A03,Historical (2015–2020),49.99898,5.96446,Kirel
+Phoxinus phoxinus,L110031A03,Historical (2015–2020),49.99898,5.96446,Kirel
+Gobio gobio,L110032A01,Historical (2015–2020),49.99808,5.96392,Tettelbaach
+Lampetra planeri,L110032A01,Historical (2015–2020),49.99808,5.96392,Tettelbaach
+Phoxinus phoxinus,L110032A01,Historical (2015–2020),49.99808,5.96392,Tettelbaach
+Alburnoides bipunctatus,L110033A02,Historical (2015–2020),49.96427,5.96725,Himmelbaach
+Gobio gobio,L110033A02,Historical (2015–2020),49.96427,5.96725,Himmelbaach
+Barbatula barbatula,L110034A01,Historical (2015–2020),50.00396,5.83953,Wemperbach
+Gasterosteus aculeatus,L110034A01,Historical (2015–2020),50.00396,5.83953,Wemperbach
+Phoxinus phoxinus,L110034A01,Historical (2015–2020),50.00396,5.83953,Wemperbach
+Gasterosteus aculeatus,L110040A02-1,Historical (2015–2020),50.0954,6.01644,Woltz
+Oncorhynchus mykiss,L110040A08-2,Historical (2015–2020),49.954323,6.024274,Clerve
+Alburnoides bipunctatus,L110042A01,Historical (2015–2020),50.01657,6.00939,Irbich
+Gobio gobio,L110042A01,Historical (2015–2020),50.01657,6.00939,Irbich
+Lampetra planeri,L110042A01,Historical (2015–2020),50.01657,6.00939,Irbich
+Alburnoides bipunctatus,L110043A02,Historical (2015–2020),50.0971,6.02774,Wemperbaach
+Barbatula barbatula,L110043A02,Historical (2015–2020),50.0971,6.02774,Wemperbaach
+Cottus rhenanus,L110043A02,Historical (2015–2020),50.0971,6.02774,Wemperbaach
+Phoxinus phoxinus,L110043A02,Historical (2015–2020),50.0971,6.02774,Wemperbaach
+Salmo trutta fario,L110043A02,Historical (2015–2020),50.0971,6.02774,Wemperbaach
+Squalius cephalus,L110043A02,Historical (2015–2020),50.0971,6.02774,Wemperbaach
+Rhodeus amarus,L112010A01-1,Historical (2015–2020),49.86806,5.77355,Sûre
+Alburnoides bipunctatus,L112010A02-1,Historical (2015–2020),49.87424,5.79548,Sûre
+Barbus barbus,L112010A02-1,Historical (2015–2020),49.87424,5.79548,Sûre
+Chondrostoma nasus,L112010A02-1,Historical (2015–2020),49.87424,5.79548,Sûre
+Cottus rhenanus,L112010A02-1,Historical (2015–2020),49.87424,5.79548,Sûre
+Gobio gobio,L112010A02-1,Historical (2015–2020),49.87424,5.79548,Sûre
+Lampetra planeri,L112010A02-1,Historical (2015–2020),49.87424,5.79548,Sûre
+Leuciscus leuciscus,L112010A02-1,Historical (2015–2020),49.87424,5.79548,Sûre
+Perca fluviatilis,L112010A02-1,Historical (2015–2020),49.87424,5.79548,Sûre
+Phoxinus phoxinus,L112010A02-1,Historical (2015–2020),49.87424,5.79548,Sûre
+Rhodeus amarus,L112010A02-1,Historical (2015–2020),49.87424,5.79548,Sûre
+Rutilus rutilus,L112010A02-1,Historical (2015–2020),49.87424,5.79548,Sûre
+Salmo trutta fario,L112010A02-1,Historical (2015–2020),49.87424,5.79548,Sûre
+Squalius cephalus,L112010A02-1,Historical (2015–2020),49.87424,5.79548,Sûre
+Alburnoides bipunctatus,L112010A07,Historical (2015–2020),49.92038,6.03213,Sûre
+Barbatula barbatula,L112010A07,Historical (2015–2020),49.92038,6.03213,Sûre
+Barbus barbus,L112010A07,Historical (2015–2020),49.92038,6.03213,Sûre
+Cottus rhenanus,L112010A07,Historical (2015–2020),49.92038,6.03213,Sûre
+Gobio gobio,L112010A07,Historical (2015–2020),49.92038,6.03213,Sûre
+Salmo trutta fario,L112010A07,Historical (2015–2020),49.92038,6.03213,Sûre
+Squalius cephalus,L112010A07,Historical (2015–2020),49.92038,6.03213,Sûre
+Thymallus thymallus,L112010A07,Historical (2015–2020),49.92038,6.03213,Sûre
+Rhodeus amarus,L112010A11,Historical (2015–2020),49.86291,6.11034,Sûre
+Alburnoides bipunctatus,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Barbatula barbatula,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Barbus barbus,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Chondrostoma nasus,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Cottus rhenanus,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Gobio gobio,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Leuciscus leuciscus,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Neogobius melanostomus,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Salmo trutta fario,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Squalius cephalus,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Thymallus thymallus,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Tinca tinca,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Neogobius melanostomus,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Rutilus rutilus,L112010A19,Historical (2015–2020),49.83373,6.38402,Sûre
+Barbatula barbatula,L112011A01,Historical (2015–2020),49.9347,6.06806,Schlenner
+Phoxinus phoxinus,L112011A01,Historical (2015–2020),49.9347,6.06806,Schlenner
+Alburnoides bipunctatus,L112013A01,Historical (2015–2020),49.84771,6.03524,Dirbech
+Cottus rhenanus,L112014A02,Historical (2015–2020),49.88834,5.88639,Ningserbach / Ueschdreferbach
+Gobio gobio,L112015A01-1,Historical (2015–2020),49.92954,5.84378,Béiwenerbach
+Perca fluviatilis,L112015A01-1,Historical (2015–2020),49.92954,5.84378,Béiwenerbach
+Phoxinus phoxinus,L112015A01-1,Historical (2015–2020),49.92954,5.84378,Béiwenerbach
+Squalius cephalus,L112015A01-1,Historical (2015–2020),49.92954,5.84378,Béiwenerbach
+Squalius cephalus,L112018A01,Historical (2015–2020),49.87636,5.78306,Syrbaach
+Cottus rhenanus,L140030A01-1,Historical (2015–2020),49.91895,6.11653,Blees
+Lampetra planeri,L140030A01-1,Historical (2015–2020),49.91895,6.11653,Blees
+Phoxinus phoxinus,L140030A01-1,Historical (2015–2020),49.91895,6.11653,Blees
+Phoxinus phoxinus,L140030A07,Historical (2015–2020),49.872868,6.1891575,Blees
+Squalius cephalus,L140030A07,Historical (2015–2020),49.872868,6.1891575,Blees
+Barbatula barbatula,L140031A01-1,Historical (2015–2020),49.88969,6.18211,Tandelerbach / Houschterbach
+Salmo trutta fario,L140031A01-1,Historical (2015–2020),49.88969,6.18211,Tandelerbach / Houschterbach
+Cottus rhenanus,L140032A01,Historical (2015–2020),49.92592,6.1170325,Stool
+Barbatula barbatula,P110044A03,Historical (2015–2020),50.07772,5.9148045,Trëtterbach
+Cottus rhenanus,P110044A03,Historical (2015–2020),50.07772,5.9148045,Trëtterbach
+Lampetra planeri,P110044A03,Historical (2015–2020),50.07772,5.9148045,Trëtterbach
+Salmo trutta fario,P110044A03,Historical (2015–2020),50.07772,5.9148045,Trëtterbach
+Barbatula barbatula,L100011A04,Historical (2015–2020),49.51338,6.047139,Alzette
+Gasterosteus aculeatus,L100011A04,Historical (2015–2020),49.51338,6.047139,Alzette
+Gobio gobio,L100011A04,Historical (2015–2020),49.51338,6.047139,Alzette
+Perca fluviatilis,L100011A04,Historical (2015–2020),49.51338,6.047139,Alzette
+Scardinius erythrophthalmus,L100011A04,Historical (2015–2020),49.51338,6.047139,Alzette
+Squalius cephalus,L100011A04,Historical (2015–2020),49.51338,6.047139,Alzette
+Barbus barbus,L100011A09,Historical (2015–2020),49.57366,6.1555443,Alzette
+Neogobius melanostomus,L100011A09,Historical (2015–2020),49.57366,6.1555443,Alzette
+Perca fluviatilis,L100011A09,Historical (2015–2020),49.57366,6.1555443,Alzette
+Leuciscus leuciscus,L100011A12A,Historical (2015–2020),49.62078,6.13219,Alzette
+Neogobius melanostomus,L100011A12A,Historical (2015–2020),49.62078,6.13219,Alzette
+Perca fluviatilis,L100011A12A,Historical (2015–2020),49.62078,6.13219,Alzette
+Barbus barbus,L100011A16-1,Historical (2015–2020),49.74706,6.1082163,Alzette
+Carassius sp.,L100011A16-1,Historical (2015–2020),49.74706,6.1082163,Alzette
+Alburnoides bipunctatus,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Carassius sp.,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Gasterosteus aculeatus,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Gobio gobio,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Neogobius melanostomus,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Rhodeus amarus,L100011A20,Historical (2015–2020),49.81478,6.0991297,Alzette
+Alburnus alburnus,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Chondrostoma nasus,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Leuciscus leuciscus,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Neogobius melanostomus,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Rutilus rutilus,L100011A21,Historical (2015–2020),49.84541,6.10589,Alzette
+Barbatula barbatula,L101530A01,Historical (2015–2020),49.575317,6.152336,Drosbech
+Neogobius melanostomus,L104030A11,Historical (2015–2020),49.74475,6.10364,Mamer
+Phoxinus phoxinus,L104032A01,Historical (2015–2020),49.64184,6.04349,Kielbaach
+Salmo trutta fario,L104032A01,Historical (2015–2020),49.64184,6.04349,Kielbaach
+Barbatula barbatula,L105030A08,Historical (2015–2020),49.67967,5.93389,Eisch
+Cottus rhenanus,L105030A08,Historical (2015–2020),49.67967,5.93389,Eisch
+Gasterosteus aculeatus,L105030A08,Historical (2015–2020),49.67967,5.93389,Eisch
+Phoxinus phoxinus,L105030A08,Historical (2015–2020),49.67967,5.93389,Eisch
+Salmo trutta fario,L105030A08,Historical (2015–2020),49.67967,5.93389,Eisch
+Gasterosteus aculeatus,L106030A02-2,Historical (2015–2020),49.76229,5.88045,Attert
+Lampetra planeri,L106030A12,Historical (2015–2020),49.81183,6.0924377,Attert
+Rutilus rutilus,L106030A12,Historical (2015–2020),49.81183,6.0924377,Attert
+Salmo trutta fario,L106031A01,Historical (2015–2020),49.78097,6.02495,Viichtbaach
+Gasterosteus aculeatus,L106033A01-1,Historical (2015–2020),49.76367,5.97668,Schwebach
+Cottus rhenanus,L106034A01,Historical (2015–2020),49.81855,5.94423,Beschruederbaach
+Gasterosteus aculeatus,L106034A01,Historical (2015–2020),49.81855,5.94423,Beschruederbaach
+Perca fluviatilis,L106034A01,Historical (2015–2020),49.81855,5.94423,Beschruederbaach
+Gasterosteus aculeatus,L106035A01,Historical (2015–2020),49.77855,5.9351,Roudbach
+Esox lucius,L106036A01,Historical (2015–2020),49.76484,5.91692,Pall
+Squalius cephalus,L106036A01,Historical (2015–2020),49.76484,5.91692,Pall
+Gasterosteus aculeatus,L106037A01,Historical (2015–2020),49.76517,5.88071,Fräsbach
+Gasterosteus aculeatus,L106038A01,Historical (2015–2020),49.75178,5.8266,Koulbich
+Squalius cephalus,L106038A01,Historical (2015–2020),49.75178,5.8266,Koulbich
+Gobio gobio,L106039A01,Historical (2015–2020),49.80844,5.78365,Rebich/Nouthemerbach
+Gasterosteus aculeatus,L106040A01,Historical (2015–2020),49.7521,5.91807,Närdenerbach
+Gobio gobio,L109011A01,Historical (2015–2020),49.53435,6.1130075,Bibeschbach
+Alburnus alburnus,L109012A01,Historical (2015–2020),49.54775,6.01141,Pissbaach/Klausbaach
+Salmo trutta fario,L106057A01-1,Historical (2015–2020),49.80715,5.8989663,Hueschterbaach
+Barbatula barbatula,L110030A02-1,Historical (2015–2020),49.97653,5.87168,Wiltz
+Cottus rhenanus,L110030A02-1,Historical (2015–2020),49.97653,5.87168,Wiltz
+Gobio gobio,L110030A02-1,Historical (2015–2020),49.97653,5.87168,Wiltz
+Lampetra planeri,L110030A02-1,Historical (2015–2020),49.97653,5.87168,Wiltz
+Salmo trutta fario,L110030A02-1,Historical (2015–2020),49.97653,5.87168,Wiltz
+Squalius cephalus,L110030A02-1,Historical (2015–2020),49.97653,5.87168,Wiltz
+Thymallus thymallus,L110030A02-1,Historical (2015–2020),49.97653,5.87168,Wiltz
+Barbatula barbatula,L110032A01,Historical (2015–2020),49.99808,5.96392,Tettelbaach
+Barbatula barbatula,L110033A01-1,Historical (2015–2020),49.98594,5.9305124,Himmelbaach / Nirterbach
+Perca fluviatilis,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Phoxinus phoxinus,L112010A17,Historical (2015–2020),49.86867,6.26292,Sûre
+Cottus rhenanus,L112013A01,Historical (2015–2020),49.84771,6.03524,Dirbech
+Anguilla anguilla,L112014A02,Historical (2015–2020),49.88834,5.88639,Ningserbach / Ueschdreferbach
+Barbatula barbatula,L122020A01,Historical (2015–2020),50.13501,6.13771,Our
+Leuciscus leuciscus,L122020A01,Historical (2015–2020),50.13501,6.13771,Our
+Perca fluviatilis,L122020A01,Historical (2015–2020),50.13501,6.13771,Our
+Rutilus rutilus,L122020A01,Historical (2015–2020),50.13501,6.13771,Our
+Perca fluviatilis,L122020A01-2,Historical (2015–2020),50.10286,6.12977,Our
+Alburnus alburnus,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Blicca bjoerkna et Abramis brama,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Perca fluviatilis,L122020A05,Historical (2015–2020),50.00279,6.14666,Our
+Barbatula barbatula,L122020A07-2,Historical (2015–2020),49.87694,6.28448,Our
+Gymnocephalus cernua,L122020A07-2,Historical (2015–2020),49.87694,6.28448,Our
+Cottus rhenanus,L122022A01-1,Historical (2015–2020),50.154465,6.1131654,Schibech
+Salmo trutta fario,L122022A01-1,Historical (2015–2020),50.154465,6.1131654,Schibech
+Phoxinus phoxinus,L141030A13-1,Historical (2015–2020),49.86252,6.26569,Ernz Blanche
+Alburnoides bipunctatus,L144030A09-1,Historical (2015–2020),49.82967,6.32974,Ernz Noire
+Barbatula barbatula,L144030A09-1,Historical (2015–2020),49.82967,6.32974,Ernz Noire
+Barbatula barbatula,L200030A11-1,Historical (2015–2020),49.4828,6.29596,Gander
+Chondrostoma nasus,L200030A11-1,Historical (2015–2020),49.4828,6.29596,Gander
+Cottus rhenanus,L200030A11-1,Historical (2015–2020),49.4828,6.29596,Gander
+Gobio gobio,L200030A11-1,Historical (2015–2020),49.4828,6.29596,Gander
+Perca fluviatilis,L200030A11-1,Historical (2015–2020),49.4828,6.29596,Gander
+Phoxinus phoxinus,L200030A11-1,Historical (2015–2020),49.4828,6.29596,Gander
+Rutilus rutilus,L200030A11-1,Historical (2015–2020),49.4828,6.29596,Gander
+Squalius cephalus,L200030A11-1,Historical (2015–2020),49.4828,6.29596,Gander
+Tinca tinca,L200030A11-1,Historical (2015–2020),49.4828,6.29596,Gander
+Carassius sp.,L200031A01,Historical (2015–2020),49.52385,6.22092,Briedemsbach
+Perca fluviatilis,L200031A01,Historical (2015–2020),49.52385,6.22092,Briedemsbach
+Phoxinus phoxinus,L200031A01,Historical (2015–2020),49.52385,6.22092,Briedemsbach
+Squalius cephalus,L200031A01,Historical (2015–2020),49.52385,6.22092,Briedemsbach
+Barbatula barbatula,L201030A06,Historical (2015–2020),49.60473,6.37984,Lenningerbach
+Phoxinus phoxinus,L201030A06,Historical (2015–2020),49.60473,6.37984,Lenningerbach
+Phoxinus phoxinus,L201031A01,Historical (2015–2020),49.61062,6.37552,Gouschtengerbach
+Barbatula barbatula,L202030A08-1,Historical (2015–2020),49.68774,6.33891,Syr
+Gobio gobio,L202030A08-1,Historical (2015–2020),49.68774,6.33891,Syr
+Neogobius melanostomus,L202030A08-1,Historical (2015–2020),49.68774,6.33891,Syr
+Phoxinus phoxinus,L202030A08-1,Historical (2015–2020),49.68774,6.33891,Syr
+Salmo trutta fario,L202030A08-1,Historical (2015–2020),49.68774,6.33891,Syr
+Squalius cephalus,L202030A08-1,Historical (2015–2020),49.68774,6.33891,Syr
+Lepomis gibbosus,L202030A12,Historical (2015–2020),49.70244,6.47355,Syr
+Perca fluviatilis,L202030A12,Historical (2015–2020),49.70244,6.47355,Syr
+Barbatula barbatula,L202031A03,Historical (2015–2020),49.7129,6.45804,Schlammbaach (Lelligerbaach)
+Cottus rhenanus,L202031A03,Historical (2015–2020),49.7129,6.45804,Schlammbaach (Lelligerbaach)
+Salmo trutta fario,L202031A03,Historical (2015–2020),49.7129,6.45804,Schlammbaach (Lelligerbaach)
+Barbatula barbatula,L202032A02-1,Historical (2015–2020),49.709785,6.4292316,Wuelbertsbach
+Cottus rhenanus,L202032A02-1,Historical (2015–2020),49.709785,6.4292316,Wuelbertsbach
+Gasterosteus aculeatus,L202032A02-1,Historical (2015–2020),49.709785,6.4292316,Wuelbertsbach
+Barbatula barbatula,L202033A02,Historical (2015–2020),49.69995,6.38374,Biwerbach
+Cottus rhenanus,L202033A02,Historical (2015–2020),49.69995,6.38374,Biwerbach
+Gobio gobio,L202033A02,Historical (2015–2020),49.69995,6.38374,Biwerbach
+Phoxinus phoxinus,L202033A02,Historical (2015–2020),49.69995,6.38374,Biwerbach
+Barbatula barbatula,L202035A01-4,Historical (2015–2020),49.711376,6.3373494,Breinertbaach
+Cottus rhenanus,L202035A01-4,Historical (2015–2020),49.711376,6.3373494,Breinertbaach
+Phoxinus phoxinus,L202035A01-4,Historical (2015–2020),49.711376,6.3373494,Breinertbaach
+Salmo trutta fario,L203031A01-1,Historical (2015–2020),49.55325,6.330694,Ierpeldengerbach
+Gobio gobio,L300032A01,Historical (2015–2020),49.52676,5.83452,Reierbaach
+Salmo trutta fario,L300032A01-1,Historical (2015–2020),49.51773,5.8403,Reierbaach
+Barbatula barbatula,L105530A03,Recent (2021–2025),49.79799,6.13625,Schrondweilerbaach
+Cottus rhenanus,L105530A03,Recent (2021–2025),49.79799,6.13625,Schrondweilerbaach
+Phoxinus phoxinus,L105530A03,Recent (2021–2025),49.79799,6.13625,Schrondweilerbaach
+Salmo trutta fario,L105530A03,Recent (2021–2025),49.79799,6.13625,Schrondweilerbaach
+Barbatula barbatula,L106030A02-2,Recent (2021–2025),49.76229,5.88045,Attert
+Cottus rhenanus,L106030A02-2,Recent (2021–2025),49.76229,5.88045,Attert
+Gobio gobio,L106030A02-2,Recent (2021–2025),49.76229,5.88045,Attert
+Lampetra planeri,L106030A02-2,Recent (2021–2025),49.76229,5.88045,Attert
+Perca fluviatilis,L106030A02-2,Recent (2021–2025),49.76229,5.88045,Attert
+Phoxinus phoxinus,L106030A02-2,Recent (2021–2025),49.76229,5.88045,Attert
+Salmo trutta fario,L106030A02-2,Recent (2021–2025),49.76229,5.88045,Attert
+Barbatula barbatula,L106031A01,Recent (2021–2025),49.78097,6.02495,Viichtbaach
+Cottus rhenanus,L106031A01,Recent (2021–2025),49.78097,6.02495,Viichtbaach
+Cottus rhenanus,L106032A01,Recent (2021–2025),49.77482,6.01094,Aeschbach
+Salmo trutta fario,L106032A01,Recent (2021–2025),49.77482,6.01094,Aeschbach
+Barbatula barbatula,L106035A01,Recent (2021–2025),49.77855,5.9351,Roudbach
+Cottus rhenanus,L106035A01,Recent (2021–2025),49.77855,5.9351,Roudbach
+Phoxinus phoxinus,L106035A01,Recent (2021–2025),49.77855,5.9351,Roudbach
+Salmo trutta fario,L106035A01,Recent (2021–2025),49.77855,5.9351,Roudbach
+Barbatula barbatula,L106037A01,Recent (2021–2025),49.76517,5.88071,Fräsbach
+Cottus rhenanus,L106037A01,Recent (2021–2025),49.76517,5.88071,Fräsbach
+Gasterosteus aculeatus,L106037A01,Recent (2021–2025),49.76517,5.88071,Fräsbach
+Salmo trutta fario,L106037A01,Recent (2021–2025),49.76517,5.88071,Fräsbach
+Barbatula barbatula,L107032A02,Recent (2021–2025),49.86334,5.99305,Mëchelbaach
+Phoxinus phoxinus,L107032A02,Recent (2021–2025),49.86334,5.99305,Mëchelbaach
+Salmo trutta fario,L107032A02,Recent (2021–2025),49.86334,5.99305,Mëchelbaach
+Barbatula barbatula,L107033A01,Recent (2021–2025),49.83982,5.9928,Turelbach
+Cottus rhenanus,L107033A01,Recent (2021–2025),49.83982,5.9928,Turelbach
+Phoxinus phoxinus,L107033A01,Recent (2021–2025),49.83982,5.9928,Turelbach
+Salmo trutta fario,L107033A01,Recent (2021–2025),49.83982,5.9928,Turelbach
+Gasterosteus aculeatus,L108032A01,Recent (2021–2025),49.59932,6.06886,Grouf
+Barbatula barbatula,L110030A01,Recent (2021–2025),50.00384,5.83946,Wiltz
+Cottus rhenanus,L110030A01,Recent (2021–2025),50.00384,5.83946,Wiltz
+Gobio gobio,L110030A01,Recent (2021–2025),50.00384,5.83946,Wiltz
+Phoxinus phoxinus,L110030A01,Recent (2021–2025),50.00384,5.83946,Wiltz
+Salmo trutta fario,L110030A01,Recent (2021–2025),50.00384,5.83946,Wiltz
+Barbatula barbatula,L110030A02-1,Recent (2021–2025),49.97653,5.87168,Wiltz
+Gobio gobio,L110030A02-1,Recent (2021–2025),49.97653,5.87168,Wiltz
+Salmo trutta fario,L110030A02-1,Recent (2021–2025),49.97653,5.87168,Wiltz
+Squalius cephalus,L110030A02-1,Recent (2021–2025),49.97653,5.87168,Wiltz
+Barbus barbus,L110030A11-1,Recent (2021–2025),49.95157,6.01649,Wiltz
+Cottus rhenanus,L110030A11-1,Recent (2021–2025),49.95157,6.01649,Wiltz
+Gobio gobio,L110030A11-1,Recent (2021–2025),49.95157,6.01649,Wiltz
+Lampetra planeri,L110030A11-1,Recent (2021–2025),49.95157,6.01649,Wiltz
+Phoxinus phoxinus,L110030A11-1,Recent (2021–2025),49.95157,6.01649,Wiltz
+Salmo trutta fario,L110030A11-1,Recent (2021–2025),49.95157,6.01649,Wiltz
+Squalius cephalus,L110030A11-1,Recent (2021–2025),49.95157,6.01649,Wiltz
+Thymallus thymallus,L110030A11-1,Recent (2021–2025),49.95157,6.01649,Wiltz
+Alburnoides bipunctatus,L110030A12,Recent (2021–2025),49.92391,6.04933,Wiltz
+Barbatula barbatula,L110030A12,Recent (2021–2025),49.92391,6.04933,Wiltz
+Barbus barbus,L110030A12,Recent (2021–2025),49.92391,6.04933,Wiltz
+Cottus rhenanus,L110030A12,Recent (2021–2025),49.92391,6.04933,Wiltz
+Gobio gobio,L110030A12,Recent (2021–2025),49.92391,6.04933,Wiltz
+Lampetra planeri,L110030A12,Recent (2021–2025),49.92391,6.04933,Wiltz
+Perca fluviatilis,L110030A12,Recent (2021–2025),49.92391,6.04933,Wiltz
+Phoxinus phoxinus,L110030A12,Recent (2021–2025),49.92391,6.04933,Wiltz
+Salmo trutta fario,L110030A12,Recent (2021–2025),49.92391,6.04933,Wiltz
+Squalius cephalus,L110030A12,Recent (2021–2025),49.92391,6.04933,Wiltz
+Thymallus thymallus,L110030A12,Recent (2021–2025),49.92391,6.04933,Wiltz
+Alburnoides bipunctatus,L110031A02,Recent (2021–2025),49.96821,5.972315,Kirel
+Cottus rhenanus,L110031A02,Recent (2021–2025),49.96821,5.972315,Kirel
+Gobio gobio,L110031A02,Recent (2021–2025),49.96821,5.972315,Kirel
+Lampetra planeri,L110031A02,Recent (2021–2025),49.96821,5.972315,Kirel
+Phoxinus phoxinus,L110031A02,Recent (2021–2025),49.96821,5.972315,Kirel
+Salmo trutta fario,L110031A02,Recent (2021–2025),49.96821,5.972315,Kirel
+Squalius cephalus,L110031A02,Recent (2021–2025),49.96821,5.972315,Kirel
+Barbatula barbatula,L110031A03,Recent (2021–2025),49.99898,5.96446,Kirel
+Cottus rhenanus,L110031A03,Recent (2021–2025),49.99898,5.96446,Kirel
+Phoxinus phoxinus,L110031A03,Recent (2021–2025),49.99898,5.96446,Kirel
+Salmo trutta fario,L110031A03,Recent (2021–2025),49.99898,5.96446,Kirel
+Barbatula barbatula,L110032A01,Recent (2021–2025),49.99808,5.96392,Tettelbaach
+Gobio gobio,L110032A01,Recent (2021–2025),49.99808,5.96392,Tettelbaach
+Phoxinus phoxinus,L110032A01,Recent (2021–2025),49.99808,5.96392,Tettelbaach
+Salmo trutta fario,L110032A01,Recent (2021–2025),49.99808,5.96392,Tettelbaach
+Barbatula barbatula,L110033A01-1,Recent (2021–2025),49.98594,5.9305124,Himmelbaach / Nirterbach
+Cottus rhenanus,L110033A01-1,Recent (2021–2025),49.98594,5.9305124,Himmelbaach / Nirterbach
+Salmo trutta fario,L110033A01-1,Recent (2021–2025),49.98594,5.9305124,Himmelbaach / Nirterbach
+Alburnoides bipunctatus,L110033A02,Recent (2021–2025),49.96427,5.96725,Himmelbaach
+Barbatula barbatula,L110033A02,Recent (2021–2025),49.96427,5.96725,Himmelbaach
+Cottus rhenanus,L110033A02,Recent (2021–2025),49.96427,5.96725,Himmelbaach
+Gobio gobio,L110033A02,Recent (2021–2025),49.96427,5.96725,Himmelbaach
+Salmo trutta fario,L110033A02,Recent (2021–2025),49.96427,5.96725,Himmelbaach
+Squalius cephalus,L110033A02,Recent (2021–2025),49.96427,5.96725,Himmelbaach
+Barbatula barbatula,L110034A01,Recent (2021–2025),50.00396,5.83953,Wemperbach
+Cottus rhenanus,L110034A01,Recent (2021–2025),50.00396,5.83953,Wemperbach
+Gasterosteus aculeatus,L110034A01,Recent (2021–2025),50.00396,5.83953,Wemperbach
+Lampetra planeri,L110034A01,Recent (2021–2025),50.00396,5.83953,Wemperbach
+Salmo trutta fario,L110034A01,Recent (2021–2025),50.00396,5.83953,Wemperbach
+Alburnoides bipunctatus,L110040A02-1,Recent (2021–2025),50.0954,6.01644,Woltz
+Barbatula barbatula,L110040A02-1,Recent (2021–2025),50.0954,6.01644,Woltz
+Cottus rhenanus,L110040A02-1,Recent (2021–2025),50.0954,6.01644,Woltz
+Gobio gobio,L110040A02-1,Recent (2021–2025),50.0954,6.01644,Woltz
+Lampetra planeri,L110040A02-1,Recent (2021–2025),50.0954,6.01644,Woltz
+Phoxinus phoxinus,L110040A02-1,Recent (2021–2025),50.0954,6.01644,Woltz
+Salmo trutta fario,L110040A02-1,Recent (2021–2025),50.0954,6.01644,Woltz
+Squalius cephalus,L110040A02-1,Recent (2021–2025),50.0954,6.01644,Woltz
+Thymallus thymallus,L110040A02-1,Recent (2021–2025),50.0954,6.01644,Woltz
+Alburnoides bipunctatus,L110040A08-2,Recent (2021–2025),49.954323,6.024274,Clerve
+Barbatula barbatula,L110040A08-2,Recent (2021–2025),49.954323,6.024274,Clerve
+Barbus barbus,L110040A08-2,Recent (2021–2025),49.954323,6.024274,Clerve
+Cottus rhenanus,L110040A08-2,Recent (2021–2025),49.954323,6.024274,Clerve
+Phoxinus phoxinus,L110040A08-2,Recent (2021–2025),49.954323,6.024274,Clerve
+Salmo trutta fario,L110040A08-2,Recent (2021–2025),49.954323,6.024274,Clerve
+Squalius cephalus,L110040A08-2,Recent (2021–2025),49.954323,6.024274,Clerve
+Thymallus thymallus,L110040A08-2,Recent (2021–2025),49.954323,6.024274,Clerve
+Cottus rhenanus,L110041A01-1,Recent (2021–2025),50.00957,6.02653,Pëntsch
+Salmo trutta fario,L110041A01-1,Recent (2021–2025),50.00957,6.02653,Pëntsch
+Alburnoides bipunctatus,L110042A01,Recent (2021–2025),50.01657,6.00939,Irbich
+Barbatula barbatula,L110042A01,Recent (2021–2025),50.01657,6.00939,Irbich
+Cottus rhenanus,L110042A01,Recent (2021–2025),50.01657,6.00939,Irbich
+Phoxinus phoxinus,L110042A01,Recent (2021–2025),50.01657,6.00939,Irbich
+Salmo trutta fario,L110042A01,Recent (2021–2025),50.01657,6.00939,Irbich
+Squalius cephalus,L110042A01,Recent (2021–2025),50.01657,6.00939,Irbich
+Barbatula barbatula,L110043A02,Recent (2021–2025),50.0971,6.02774,Wemperbaach
+Cottus rhenanus,L110043A02,Recent (2021–2025),50.0971,6.02774,Wemperbaach
+Gobio gobio,L110043A02,Recent (2021–2025),50.0971,6.02774,Wemperbaach
+Phoxinus phoxinus,L110043A02,Recent (2021–2025),50.0971,6.02774,Wemperbaach
+Salmo trutta fario,L110043A02,Recent (2021–2025),50.0971,6.02774,Wemperbaach
+Squalius cephalus,L110043A02,Recent (2021–2025),50.0971,6.02774,Wemperbaach
+Thymallus thymallus,L110043A02,Recent (2021–2025),50.0971,6.02774,Wemperbaach
+Barbatula barbatula,L112010A01-1,Recent (2021–2025),49.86806,5.77355,Sûre
+Chondrostoma nasus,L112010A01-1,Recent (2021–2025),49.86806,5.77355,Sûre
+Cobitis taenia,L112010A01-1,Recent (2021–2025),49.86806,5.77355,Sûre
+Cottus rhenanus,L112010A01-1,Recent (2021–2025),49.86806,5.77355,Sûre
+Lampetra planeri,L112010A01-1,Recent (2021–2025),49.86806,5.77355,Sûre
+Leuciscus leuciscus,L112010A01-1,Recent (2021–2025),49.86806,5.77355,Sûre
+Salmo trutta fario,L112010A01-1,Recent (2021–2025),49.86806,5.77355,Sûre
+Squalius cephalus,L112010A01-1,Recent (2021–2025),49.86806,5.77355,Sûre
+Alburnoides bipunctatus,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Alburnus alburnus,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Barbatula barbatula,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Barbus barbus,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Cottus rhenanus,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Gobio gobio,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Lampetra planeri,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Leuciscus leuciscus,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Perca fluviatilis,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Phoxinus phoxinus,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Rhodeus amarus,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Rutilus rutilus,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Salmo trutta fario,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Squalius cephalus,L112010A02-1,Recent (2021–2025),49.87424,5.79548,Sûre
+Alburnoides bipunctatus,L112010A07,Recent (2021–2025),49.92038,6.03213,Sûre
+Barbatula barbatula,L112010A07,Recent (2021–2025),49.92038,6.03213,Sûre
+Barbus barbus,L112010A07,Recent (2021–2025),49.92038,6.03213,Sûre
+Carassius sp.,L112010A07,Recent (2021–2025),49.92038,6.03213,Sûre
+Cottus rhenanus,L112010A07,Recent (2021–2025),49.92038,6.03213,Sûre
+Gobio gobio,L112010A07,Recent (2021–2025),49.92038,6.03213,Sûre
+Lampetra planeri,L112010A07,Recent (2021–2025),49.92038,6.03213,Sûre
+Phoxinus phoxinus,L112010A07,Recent (2021–2025),49.92038,6.03213,Sûre
+Salmo trutta fario,L112010A07,Recent (2021–2025),49.92038,6.03213,Sûre
+Squalius cephalus,L112010A07,Recent (2021–2025),49.92038,6.03213,Sûre
+Thymallus thymallus,L112010A07,Recent (2021–2025),49.92038,6.03213,Sûre
+Alburnoides bipunctatus,L112010A11,Recent (2021–2025),49.86291,6.11034,Sûre
+Barbatula barbatula,L112010A11,Recent (2021–2025),49.86291,6.11034,Sûre
+Barbus barbus,L112010A11,Recent (2021–2025),49.86291,6.11034,Sûre
+Cottus rhenanus,L112010A11,Recent (2021–2025),49.86291,6.11034,Sûre
+Gasterosteus aculeatus,L112010A11,Recent (2021–2025),49.86291,6.11034,Sûre
+Gobio gobio,L112010A11,Recent (2021–2025),49.86291,6.11034,Sûre
+Phoxinus phoxinus,L112010A11,Recent (2021–2025),49.86291,6.11034,Sûre
+Pseudorasbora parva,L112010A11,Recent (2021–2025),49.86291,6.11034,Sûre
+Salmo trutta fario,L112010A11,Recent (2021–2025),49.86291,6.11034,Sûre
+Squalius cephalus,L112010A11,Recent (2021–2025),49.86291,6.11034,Sûre
+Thymallus thymallus,L112010A11,Recent (2021–2025),49.86291,6.11034,Sûre
+Alburnoides bipunctatus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Alburnus alburnus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Anguilla anguilla,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Barbatula barbatula,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Barbus barbus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Carassius gibelio,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Cottus rhenanus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Cyprinus carpio,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Esox lucius,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Gasterosteus aculeatus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Gobio gobio,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Leuciscus leuciscus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Neogobius melanostomus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Perca fluviatilis,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Phoxinus phoxinus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Pseudorasbora parva,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Rutilus rutilus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Squalius cephalus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Thymallus thymallus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Tinca tinca,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Alburnoides bipunctatus,L112010A19,Recent (2021–2025),49.83373,6.38402,Sûre
+Barbatula barbatula,L112010A19,Recent (2021–2025),49.83373,6.38402,Sûre
+Barbus barbus,L112010A19,Recent (2021–2025),49.83373,6.38402,Sûre
+Cottus rhenanus,L112010A19,Recent (2021–2025),49.83373,6.38402,Sûre
+Neogobius melanostomus,L112010A19,Recent (2021–2025),49.83373,6.38402,Sûre
+Phoxinus phoxinus,L112010A19,Recent (2021–2025),49.83373,6.38402,Sûre
+Salmo trutta fario,L112010A19,Recent (2021–2025),49.83373,6.38402,Sûre
+Squalius cephalus,L112010A19,Recent (2021–2025),49.83373,6.38402,Sûre
+Thymallus thymallus,L112010A19,Recent (2021–2025),49.83373,6.38402,Sûre
+Barbatula barbatula,L112011A01,Recent (2021–2025),49.9347,6.06806,Schlenner
+Cottus rhenanus,L112011A01,Recent (2021–2025),49.9347,6.06806,Schlenner
+Salmo trutta fario,L112011A01,Recent (2021–2025),49.9347,6.06806,Schlenner
+Cottus rhenanus,L112012A01,Recent (2021–2025),49.90561,5.95397,Schlirbech
+Phoxinus phoxinus,L112012A01,Recent (2021–2025),49.90561,5.95397,Schlirbech
+Salmo trutta fario,L112012A01,Recent (2021–2025),49.90561,5.95397,Schlirbech
+Cottus rhenanus,L112013A01,Recent (2021–2025),49.84771,6.03524,Dirbech
+Perca fluviatilis,L112013A01,Recent (2021–2025),49.84771,6.03524,Dirbech
+Salmo trutta fario,L112013A01,Recent (2021–2025),49.84771,6.03524,Dirbech
+Barbatula barbatula,L112014A02,Recent (2021–2025),49.88834,5.88639,Ningserbach / Ueschdreferbach
+Salmo trutta fario,L112014A02,Recent (2021–2025),49.88834,5.88639,Ningserbach / Ueschdreferbach
+Cottus rhenanus,L112015A01-1,Recent (2021–2025),49.92954,5.84378,Béiwenerbach
+Perca fluviatilis,L112015A01-1,Recent (2021–2025),49.92954,5.84378,Béiwenerbach
+Salmo trutta fario,L112015A01-1,Recent (2021–2025),49.92954,5.84378,Béiwenerbach
+Squalius cephalus,L112015A01-1,Recent (2021–2025),49.92954,5.84378,Béiwenerbach
+Alburnoides bipunctatus,L112018A01,Recent (2021–2025),49.87636,5.78306,Syrbaach
+Barbatula barbatula,L112018A01,Recent (2021–2025),49.87636,5.78306,Syrbaach
+Cottus rhenanus,L112018A01,Recent (2021–2025),49.87636,5.78306,Syrbaach
+Gobio gobio,L112018A01,Recent (2021–2025),49.87636,5.78306,Syrbaach
+Phoxinus phoxinus,L112018A01,Recent (2021–2025),49.87636,5.78306,Syrbaach
+Salmo trutta fario,L112018A01,Recent (2021–2025),49.87636,5.78306,Syrbaach
+Squalius cephalus,L112018A01,Recent (2021–2025),49.87636,5.78306,Syrbaach
+Barbatula barbatula,L140033A01,Recent (2021–2025),49.86412,6.17704,Tirelbaach
+Cottus rhenanus,L140033A01,Recent (2021–2025),49.86412,6.17704,Tirelbaach
+Salmo trutta fario,L140033A01,Recent (2021–2025),49.86412,6.17704,Tirelbaach
+Gasterosteus aculeatus,L144030A03,Recent (2021–2025),49.70129,6.26024,Ernz Noire
+Barbatula barbatula,L202033A02,Recent (2021–2025),49.69995,6.38374,Biwerbach
+Cottus rhenanus,L202033A02,Recent (2021–2025),49.69995,6.38374,Biwerbach
+Gobio gobio,L202033A02,Recent (2021–2025),49.69995,6.38374,Biwerbach
+Phoxinus phoxinus,L202033A02,Recent (2021–2025),49.69995,6.38374,Biwerbach
+Salmo trutta fario,L202033A02,Recent (2021–2025),49.69995,6.38374,Biwerbach
+Cobitis taenia,L202035A01-4,Recent (2021–2025),49.711376,6.3373494,Breinertbaach
+Cottus rhenanus,L202035A01-4,Recent (2021–2025),49.711376,6.3373494,Breinertbaach
+Gasterosteus aculeatus,L202035A01-4,Recent (2021–2025),49.711376,6.3373494,Breinertbaach
+Phoxinus phoxinus,L202035A01-4,Recent (2021–2025),49.711376,6.3373494,Breinertbaach
+Barbatula barbatula,L202036A01,Recent (2021–2025),49.69462,6.38478,Fluessweilerbaach
+Cottus rhenanus,L202036A01,Recent (2021–2025),49.69462,6.38478,Fluessweilerbaach
+Gasterosteus aculeatus,L202036A01,Recent (2021–2025),49.69462,6.38478,Fluessweilerbaach
+Phoxinus phoxinus,L202036A01,Recent (2021–2025),49.69462,6.38478,Fluessweilerbaach
+Alburnoides bipunctatus,L100011A04,Recent (2021–2025),49.51338,6.047139,Alzette
+Barbatula barbatula,L100011A04,Recent (2021–2025),49.51338,6.047139,Alzette
+Gasterosteus aculeatus,L100011A04,Recent (2021–2025),49.51338,6.047139,Alzette
+Gobio gobio,L100011A04,Recent (2021–2025),49.51338,6.047139,Alzette
+Perca fluviatilis,L100011A04,Recent (2021–2025),49.51338,6.047139,Alzette
+Rutilus rutilus,L100011A04,Recent (2021–2025),49.51338,6.047139,Alzette
+Scardinius erythrophthalmus,L100011A04,Recent (2021–2025),49.51338,6.047139,Alzette
+Squalius cephalus,L100011A04,Recent (2021–2025),49.51338,6.047139,Alzette
+Barbatula barbatula,L100011A09,Recent (2021–2025),49.57366,6.1555443,Alzette
+Barbus barbus,L100011A09,Recent (2021–2025),49.57366,6.1555443,Alzette
+Carassius gibelio,L100011A09,Recent (2021–2025),49.57366,6.1555443,Alzette
+Gasterosteus aculeatus,L100011A09,Recent (2021–2025),49.57366,6.1555443,Alzette
+Gobio gobio,L100011A09,Recent (2021–2025),49.57366,6.1555443,Alzette
+Neogobius melanostomus,L100011A09,Recent (2021–2025),49.57366,6.1555443,Alzette
+Rutilus rutilus,L100011A09,Recent (2021–2025),49.57366,6.1555443,Alzette
+Squalius cephalus,L100011A09,Recent (2021–2025),49.57366,6.1555443,Alzette
+Barbatula barbatula,L100011A12A,Recent (2021–2025),49.62078,6.13219,Alzette
+Barbus barbus,L100011A12A,Recent (2021–2025),49.62078,6.13219,Alzette
+Gasterosteus aculeatus,L100011A12A,Recent (2021–2025),49.62078,6.13219,Alzette
+Gobio gobio,L100011A12A,Recent (2021–2025),49.62078,6.13219,Alzette
+Neogobius melanostomus,L100011A12A,Recent (2021–2025),49.62078,6.13219,Alzette
+Phoxinus phoxinus,L100011A12A,Recent (2021–2025),49.62078,6.13219,Alzette
+Rutilus rutilus,L100011A12A,Recent (2021–2025),49.62078,6.13219,Alzette
+Squalius cephalus,L100011A12A,Recent (2021–2025),49.62078,6.13219,Alzette
+Alburnoides bipunctatus,L100011A16-1,Recent (2021–2025),49.74706,6.1082163,Alzette
+Alburnus alburnus,L100011A16-1,Recent (2021–2025),49.74706,6.1082163,Alzette
+Barbatula barbatula,L100011A16-1,Recent (2021–2025),49.74706,6.1082163,Alzette
+Barbus barbus,L100011A16-1,Recent (2021–2025),49.74706,6.1082163,Alzette
+Cobitis taenia,L100011A16-1,Recent (2021–2025),49.74706,6.1082163,Alzette
+Gasterosteus aculeatus,L100011A16-1,Recent (2021–2025),49.74706,6.1082163,Alzette
+Gobio gobio,L100011A16-1,Recent (2021–2025),49.74706,6.1082163,Alzette
+Leuciscus leuciscus,L100011A16-1,Recent (2021–2025),49.74706,6.1082163,Alzette
+Neogobius melanostomus,L100011A16-1,Recent (2021–2025),49.74706,6.1082163,Alzette
+Phoxinus phoxinus,L100011A16-1,Recent (2021–2025),49.74706,6.1082163,Alzette
+Pseudorasbora parva,L100011A16-1,Recent (2021–2025),49.74706,6.1082163,Alzette
+Rutilus rutilus,L100011A16-1,Recent (2021–2025),49.74706,6.1082163,Alzette
+Squalius cephalus,L100011A16-1,Recent (2021–2025),49.74706,6.1082163,Alzette
+Alburnoides bipunctatus,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Barbatula barbatula,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Barbus barbus,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Cottus rhenanus,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Gasterosteus aculeatus,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Gobio gobio,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Neogobius melanostomus,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Phoxinus phoxinus,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Rhodeus amarus,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Rutilus rutilus,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Squalius cephalus,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Thymallus thymallus,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Alburnoides bipunctatus,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Barbatula barbatula,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Barbus barbus,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Chondrostoma nasus,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Cottus rhenanus,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Gasterosteus aculeatus,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Gobio gobio,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Leuciscus leuciscus,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Neogobius melanostomus,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Phoxinus phoxinus,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Pseudorasbora parva,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Rhodeus amarus,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Salmo trutta fario,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Squalius cephalus,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Thymallus thymallus,L100011A21,Recent (2021–2025),49.84541,6.10589,Alzette
+Alburnoides bipunctatus,L101030A09,Recent (2021–2025),49.5221,6.03625,Mess
+Barbatula barbatula,L101030A09,Recent (2021–2025),49.5221,6.03625,Mess
+Gasterosteus aculeatus,L101030A09,Recent (2021–2025),49.5221,6.03625,Mess
+Gobio gobio,L101030A09,Recent (2021–2025),49.5221,6.03625,Mess
+Rutilus rutilus,L101030A09,Recent (2021–2025),49.5221,6.03625,Mess
+Squalius cephalus,L101030A09,Recent (2021–2025),49.5221,6.03625,Mess
+Barbatula barbatula,L101530A01,Recent (2021–2025),49.575317,6.152336,Drosbech
+Gasterosteus aculeatus,L102030A04,Recent (2021–2025),49.51218,6.0635,Kaylbach
+Barbatula barbatula,L103030A06,Recent (2021–2025),49.51497,6.09705,Düdelingerbach
+Gasterosteus aculeatus,L103030A06,Recent (2021–2025),49.51497,6.09705,Düdelingerbach
+Gobio gobio,L103030A06,Recent (2021–2025),49.51497,6.09705,Düdelingerbach
+Perca fluviatilis,L103030A06,Recent (2021–2025),49.51497,6.09705,Düdelingerbach
+Squalius cephalus,L103030A06,Recent (2021–2025),49.51497,6.09705,Düdelingerbach
+Alburnoides bipunctatus,L104030A11,Recent (2021–2025),49.74475,6.10364,Mamer
+Barbatula barbatula,L104030A11,Recent (2021–2025),49.74475,6.10364,Mamer
+Cottus rhenanus,L104030A11,Recent (2021–2025),49.74475,6.10364,Mamer
+Leuciscus leuciscus,L104030A11,Recent (2021–2025),49.74475,6.10364,Mamer
+Neogobius melanostomus,L104030A11,Recent (2021–2025),49.74475,6.10364,Mamer
+Pseudorasbora parva,L104030A11,Recent (2021–2025),49.74475,6.10364,Mamer
+Rutilus rutilus,L104030A11,Recent (2021–2025),49.74475,6.10364,Mamer
+Salmo trutta fario,L104030A11,Recent (2021–2025),49.74475,6.10364,Mamer
+Squalius cephalus,L104030A11,Recent (2021–2025),49.74475,6.10364,Mamer
+Barbatula barbatula,L104031A01,Recent (2021–2025),49.62778,6.02467,Faulbaach
+Gasterosteus aculeatus,L104031A01,Recent (2021–2025),49.62778,6.02467,Faulbaach
+Barbatula barbatula,L104032A01,Recent (2021–2025),49.64184,6.04349,Kielbaach
+Cottus rhenanus,L104032A01,Recent (2021–2025),49.64184,6.04349,Kielbaach
+Phoxinus phoxinus,L104032A01,Recent (2021–2025),49.64184,6.04349,Kielbaach
+Salmo trutta fario,L104032A01,Recent (2021–2025),49.64184,6.04349,Kielbaach
+Barbatula barbatula,L105030A08,Recent (2021–2025),49.67967,5.93389,Eisch
+Cottus rhenanus,L105030A08,Recent (2021–2025),49.67967,5.93389,Eisch
+Gasterosteus aculeatus,L105030A08,Recent (2021–2025),49.67967,5.93389,Eisch
+Phoxinus phoxinus,L105030A08,Recent (2021–2025),49.67967,5.93389,Eisch
+Salmo trutta fario,L105030A08,Recent (2021–2025),49.67967,5.93389,Eisch
+Alburnoides bipunctatus,L105030A12-1,Recent (2021–2025),49.75135,6.10174,Eisch
+Barbatula barbatula,L105030A12-1,Recent (2021–2025),49.75135,6.10174,Eisch
+Gobio gobio,L105030A12-1,Recent (2021–2025),49.75135,6.10174,Eisch
+Neogobius melanostomus,L105030A12-1,Recent (2021–2025),49.75135,6.10174,Eisch
+Salmo trutta fario,L105030A12-1,Recent (2021–2025),49.75135,6.10174,Eisch
+Squalius cephalus,L105030A12-1,Recent (2021–2025),49.75135,6.10174,Eisch
+Barbatula barbatula,L105031A01,Recent (2021–2025),49.64689,5.93034,Kolerbaach
+Gasterosteus aculeatus,L105031A01,Recent (2021–2025),49.64689,5.93034,Kolerbaach
+Phoxinus phoxinus,L105031A01,Recent (2021–2025),49.64689,5.93034,Kolerbaach
+Gasterosteus aculeatus,L106030A02-2,Recent (2021–2025),49.76229,5.88045,Attert
+Thymallus thymallus,L106030A02-2,Recent (2021–2025),49.76229,5.88045,Attert
+Alburnoides bipunctatus,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Barbatula barbatula,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Barbus barbus,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Cottus rhenanus,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Gasterosteus aculeatus,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Gobio gobio,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Lampetra planeri,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Leuciscus leuciscus,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Rutilus rutilus,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Salmo trutta fario,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Squalius cephalus,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Thymallus thymallus,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Gobio gobio,L106031A01,Recent (2021–2025),49.78097,6.02495,Viichtbaach
+Phoxinus phoxinus,L106031A01,Recent (2021–2025),49.78097,6.02495,Viichtbaach
+Salmo trutta fario,L106031A01,Recent (2021–2025),49.78097,6.02495,Viichtbaach
+Barbatula barbatula,L106032A01,Recent (2021–2025),49.77482,6.01094,Aeschbach
+Phoxinus phoxinus,L106032A01,Recent (2021–2025),49.77482,6.01094,Aeschbach
+Barbatula barbatula,L106033A01-1,Recent (2021–2025),49.76367,5.97668,Schwebach
+Cottus rhenanus,L106033A01-1,Recent (2021–2025),49.76367,5.97668,Schwebach
+Gasterosteus aculeatus,L106033A01-1,Recent (2021–2025),49.76367,5.97668,Schwebach
+Cottus rhenanus,L106034A01,Recent (2021–2025),49.81855,5.94423,Beschruederbaach
+Salmo trutta fario,L106034A01,Recent (2021–2025),49.81855,5.94423,Beschruederbaach
+Salmo trutta fario,L106034A01-2,Recent (2021–2025),49.82664,5.93293,Beschruederbaach
+Cottus rhenanus,L106036A01,Recent (2021–2025),49.76484,5.91692,Pall
+Gasterosteus aculeatus,L106036A01,Recent (2021–2025),49.76484,5.91692,Pall
+Gobio gobio,L106036A01,Recent (2021–2025),49.76484,5.91692,Pall
+Phoxinus phoxinus,L106036A01,Recent (2021–2025),49.76484,5.91692,Pall
+Salmo trutta fario,L106036A01,Recent (2021–2025),49.76484,5.91692,Pall
+Tinca tinca,L106036A01,Recent (2021–2025),49.76484,5.91692,Pall
+Barbatula barbatula,L106038A01,Recent (2021–2025),49.75178,5.8266,Koulbich
+Phoxinus phoxinus,L106038A01,Recent (2021–2025),49.75178,5.8266,Koulbich
+Salmo trutta fario,L106038A01,Recent (2021–2025),49.75178,5.8266,Koulbich
+Salmo trutta fario,L106038A02,Recent (2021–2025),49.79818,5.81005,Koulbich
+Salmo trutta fario,L106039A01,Recent (2021–2025),49.80844,5.78365,Rebich/Nouthemerbach
+Barbatula barbatula,L106040A01,Recent (2021–2025),49.7521,5.91807,Närdenerbach
+Gasterosteus aculeatus,L106040A01,Recent (2021–2025),49.7521,5.91807,Närdenerbach
+Gobio gobio,L106040A01,Recent (2021–2025),49.7521,5.91807,Närdenerbach
+Salmo trutta fario,L106040A01,Recent (2021–2025),49.7521,5.91807,Närdenerbach
+Squalius cephalus,L106040A01,Recent (2021–2025),49.7521,5.91807,Närdenerbach
+Salmo trutta fario,L106057A01,Recent (2021–2025),49.80952,5.90583,Hueschterbaach
+Salmo trutta fario,L106057A01-1,Recent (2021–2025),49.80715,5.8989663,Hueschterbaach
+Alburnoides bipunctatus,L107030A09,Recent (2021–2025),49.8601,6.08006,Wark
+Cottus rhenanus,L107030A09,Recent (2021–2025),49.8601,6.08006,Wark
+Gobio gobio,L107030A09,Recent (2021–2025),49.8601,6.08006,Wark
+Phoxinus phoxinus,L107030A09,Recent (2021–2025),49.8601,6.08006,Wark
+Salmo trutta fario,L107030A09,Recent (2021–2025),49.8601,6.08006,Wark
+Squalius cephalus,L107030A09,Recent (2021–2025),49.8601,6.08006,Wark
+Barbatula barbatula,L107031A01,Recent (2021–2025),49.85521,6.04719,Fél
+Phoxinus phoxinus,L107031A01,Recent (2021–2025),49.85521,6.04719,Fél
+Barbatula barbatula,L107032A01,Recent (2021–2025),49.84761,6.03525,Mëchelbaach
+Phoxinus phoxinus,L107032A01,Recent (2021–2025),49.84761,6.03525,Mëchelbaach
+Salmo trutta fario,L107032A01,Recent (2021–2025),49.84761,6.03525,Mëchelbaach
+Cottus rhenanus,L107032A02,Recent (2021–2025),49.86334,5.99305,Mëchelbaach
+Barbatula barbatula,L107033A01-1,Recent (2021–2025),49.84691,5.9865274,Turelbach
+Cottus rhenanus,L107033A01-1,Recent (2021–2025),49.84691,5.9865274,Turelbach
+Gobio gobio,L107033A01-1,Recent (2021–2025),49.84691,5.9865274,Turelbach
+Phoxinus phoxinus,L107033A01-1,Recent (2021–2025),49.84691,5.9865274,Turelbach
+Rutilus rutilus,L107033A01-1,Recent (2021–2025),49.84691,5.9865274,Turelbach
+Salmo trutta fario,L107033A01-1,Recent (2021–2025),49.84691,5.9865274,Turelbach
+Squalius cephalus,L107033A01-1,Recent (2021–2025),49.84691,5.9865274,Turelbach
+Gasterosteus aculeatus,L108030A01,Recent (2021–2025),49.59954,6.10546,Merlerbaach
+Gasterosteus aculeatus,L108031A01,Recent (2021–2025),49.5906,6.10604,Zéisséngerbaach
+Scardinius erythrophthalmus,L108032A01,Recent (2021–2025),49.59932,6.06886,Grouf
+Barbatula barbatula,L109011A01,Recent (2021–2025),49.53435,6.1130075,Bibeschbach
+Gasterosteus aculeatus,L109011A01,Recent (2021–2025),49.53435,6.1130075,Bibeschbach
+Barbatula barbatula,L109012A01,Recent (2021–2025),49.54775,6.01141,Pissbaach/Klausbaach
+Gasterosteus aculeatus,L109012A01,Recent (2021–2025),49.54775,6.01141,Pissbaach/Klausbaach
+Gobio gobio,L109012A01,Recent (2021–2025),49.54775,6.01141,Pissbaach/Klausbaach
+Squalius cephalus,L109012A01,Recent (2021–2025),49.54775,6.01141,Pissbaach/Klausbaach
+Lepomis gibbosus,L101030A09,Recent (2021–2025),49.5221,6.03625,Mess
+Pseudorasbora parva,L101030A09,Recent (2021–2025),49.5221,6.03625,Mess
+Barbatula barbatula,L106036A01,Recent (2021–2025),49.76484,5.91692,Pall
+Blicca bjoerkna et Abramis brama,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Chondrostoma nasus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Rhodeus amarus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Salmo trutta fario,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Barbatula barbatula,L122020A01,Recent (2021–2025),50.13501,6.13771,Our
+Barbus barbus,L122020A01,Recent (2021–2025),50.13501,6.13771,Our
+Blicca bjoerkna et Abramis brama,L122020A01,Recent (2021–2025),50.13501,6.13771,Our
+Chondrostoma nasus,L122020A01,Recent (2021–2025),50.13501,6.13771,Our
+Cottus rhenanus,L122020A01,Recent (2021–2025),50.13501,6.13771,Our
+Lampetra planeri,L122020A01,Recent (2021–2025),50.13501,6.13771,Our
+Perca fluviatilis,L122020A01,Recent (2021–2025),50.13501,6.13771,Our
+Rutilus rutilus,L122020A01,Recent (2021–2025),50.13501,6.13771,Our
+Salmo trutta fario,L122020A01,Recent (2021–2025),50.13501,6.13771,Our
+Squalius cephalus,L122020A01,Recent (2021–2025),50.13501,6.13771,Our
+Barbatula barbatula,L122020A01-2,Recent (2021–2025),50.10286,6.12977,Our
+Barbus barbus,L122020A01-2,Recent (2021–2025),50.10286,6.12977,Our
+Blicca bjoerkna et Abramis brama,L122020A01-2,Recent (2021–2025),50.10286,6.12977,Our
+Chondrostoma nasus,L122020A01-2,Recent (2021–2025),50.10286,6.12977,Our
+Cottus rhenanus,L122020A01-2,Recent (2021–2025),50.10286,6.12977,Our
+Gobio gobio,L122020A01-2,Recent (2021–2025),50.10286,6.12977,Our
+Lampetra planeri,L122020A01-2,Recent (2021–2025),50.10286,6.12977,Our
+Rhodeus amarus,L122020A01-2,Recent (2021–2025),50.10286,6.12977,Our
+Salmo trutta fario,L122020A01-2,Recent (2021–2025),50.10286,6.12977,Our
+Squalius cephalus,L122020A01-2,Recent (2021–2025),50.10286,6.12977,Our
+Alburnoides bipunctatus,L122020A05,Recent (2021–2025),50.00279,6.14666,Our
+Alburnus alburnus,L122020A05,Recent (2021–2025),50.00279,6.14666,Our
+Barbatula barbatula,L122020A05,Recent (2021–2025),50.00279,6.14666,Our
+Barbus barbus,L122020A05,Recent (2021–2025),50.00279,6.14666,Our
+Cottus rhenanus,L122020A05,Recent (2021–2025),50.00279,6.14666,Our
+Gobio gobio,L122020A05,Recent (2021–2025),50.00279,6.14666,Our
+Leuciscus leuciscus,L122020A05,Recent (2021–2025),50.00279,6.14666,Our
+Perca fluviatilis,L122020A05,Recent (2021–2025),50.00279,6.14666,Our
+Phoxinus phoxinus,L122020A05,Recent (2021–2025),50.00279,6.14666,Our
+Salmo trutta fario,L122020A05,Recent (2021–2025),50.00279,6.14666,Our
+Squalius cephalus,L122020A05,Recent (2021–2025),50.00279,6.14666,Our
+Thymallus thymallus,L122020A05,Recent (2021–2025),50.00279,6.14666,Our
+Alburnoides bipunctatus,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Anguilla anguilla,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Barbatula barbatula,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Barbus barbus,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Chondrostoma nasus,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Cottus rhenanus,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Gobio gobio,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Gymnocephalus cernua,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Leuciscus leuciscus,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Neogobius melanostomus,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Perca fluviatilis,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Phoxinus phoxinus,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Rhodeus amarus,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Rutilus rutilus,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Salmo trutta fario,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Squalius cephalus,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Thymallus thymallus,L122020A07-2,Recent (2021–2025),49.87694,6.28448,Our
+Cottus rhenanus,L122022A01-1,Recent (2021–2025),50.154465,6.1131654,Schibech
+Salmo trutta fario,L122022A01-1,Recent (2021–2025),50.154465,6.1131654,Schibech
+Cottus rhenanus,L140030A01-1,Recent (2021–2025),49.91895,6.11653,Blees
+Salmo trutta fario,L140030A01-1,Recent (2021–2025),49.91895,6.11653,Blees
+Barbatula barbatula,L140030A07,Recent (2021–2025),49.872868,6.1891575,Blees
+Cottus rhenanus,L140030A07,Recent (2021–2025),49.872868,6.1891575,Blees
+Salmo trutta fario,L140030A07,Recent (2021–2025),49.872868,6.1891575,Blees
+Barbatula barbatula,L140031A01-1,Recent (2021–2025),49.88969,6.18211,Tandelerbach / Houschterbach
+Cottus rhenanus,L140031A01-1,Recent (2021–2025),49.88969,6.18211,Tandelerbach / Houschterbach
+Phoxinus phoxinus,L140031A01-1,Recent (2021–2025),49.88969,6.18211,Tandelerbach / Houschterbach
+Salmo trutta fario,L140031A01-1,Recent (2021–2025),49.88969,6.18211,Tandelerbach / Houschterbach
+Barbatula barbatula,L141030A13-1,Recent (2021–2025),49.86252,6.26569,Ernz Blanche
+Phoxinus phoxinus,L141030A13-1,Recent (2021–2025),49.86252,6.26569,Ernz Blanche
+Salmo trutta fario,L141030A13-1,Recent (2021–2025),49.86252,6.26569,Ernz Blanche
+Cottus rhenanus,L144030A09-1,Recent (2021–2025),49.82967,6.32974,Ernz Noire
+Phoxinus phoxinus,L144030A09-1,Recent (2021–2025),49.82967,6.32974,Ernz Noire
+Salmo trutta fario,L144030A09-1,Recent (2021–2025),49.82967,6.32974,Ernz Noire
+Thymallus thymallus,L144030A09-1,Recent (2021–2025),49.82967,6.32974,Ernz Noire
+Cottus rhenanus,L144032A01-1,Recent (2021–2025),49.78817,6.31722,Consdreferbach
+Salmo trutta fario,L144032A01-1,Recent (2021–2025),49.78817,6.31722,Consdreferbach
+Cottus rhenanus,L145030A01-1,Recent (2021–2025),49.79894,6.3903,Lauterbuererbach
+Salmo trutta fario,L145030A01-1,Recent (2021–2025),49.79894,6.3903,Lauterbuererbach
+Barbatula barbatula,L146030A01,Recent (2021–2025),49.80832,6.42856,Alewerbaach/ Osweilerbach
+Gasterosteus aculeatus,L146030A01,Recent (2021–2025),49.80832,6.42856,Alewerbaach/ Osweilerbach
+Salmo trutta fario,L146030A01,Recent (2021–2025),49.80832,6.42856,Alewerbaach/ Osweilerbach
+Cottus rhenanus,L147030A01,Recent (2021–2025),49.77198,6.51105,Girsterbach
+Phoxinus phoxinus,L147030A01,Recent (2021–2025),49.77198,6.51105,Girsterbach
+Salmo trutta fario,L147030A01,Recent (2021–2025),49.77198,6.51105,Girsterbach
+Salmo trutta fario,L148030A01,Recent (2021–2025),49.72291,6.48452,Sernigerbach
+Barbatula barbatula,L200030A11-1,Recent (2021–2025),49.4828,6.29596,Gander
+Cottus rhenanus,L200030A11-1,Recent (2021–2025),49.4828,6.29596,Gander
+Gasterosteus aculeatus,L200030A11-1,Recent (2021–2025),49.4828,6.29596,Gander
+Gobio gobio,L200030A11-1,Recent (2021–2025),49.4828,6.29596,Gander
+Barbatula barbatula,L200031A01,Recent (2021–2025),49.52385,6.22092,Briedemsbach
+Cottus rhenanus,L200031A01,Recent (2021–2025),49.52385,6.22092,Briedemsbach
+Gasterosteus aculeatus,L200031A01,Recent (2021–2025),49.52385,6.22092,Briedemsbach
+Phoxinus phoxinus,L200031A01,Recent (2021–2025),49.52385,6.22092,Briedemsbach
+Barbatula barbatula,L201030A06,Recent (2021–2025),49.60473,6.37984,Lenningerbach
+Cottus rhenanus,L201030A06,Recent (2021–2025),49.60473,6.37984,Lenningerbach
+Phoxinus phoxinus,L201030A06,Recent (2021–2025),49.60473,6.37984,Lenningerbach
+Salmo trutta fario,L201030A06,Recent (2021–2025),49.60473,6.37984,Lenningerbach
+Barbatula barbatula,L201031A01,Recent (2021–2025),49.61062,6.37552,Gouschtengerbach
+Phoxinus phoxinus,L201031A01,Recent (2021–2025),49.61062,6.37552,Gouschtengerbach
+Salmo trutta fario,L201031A01,Recent (2021–2025),49.61062,6.37552,Gouschtengerbach
+Barbatula barbatula,L202030A08-1,Recent (2021–2025),49.68774,6.33891,Syr
+Cottus rhenanus,L202030A08-1,Recent (2021–2025),49.68774,6.33891,Syr
+Neogobius melanostomus,L202030A08-1,Recent (2021–2025),49.68774,6.33891,Syr
+Phoxinus phoxinus,L202030A08-1,Recent (2021–2025),49.68774,6.33891,Syr
+Salmo trutta fario,L202030A08-1,Recent (2021–2025),49.68774,6.33891,Syr
+Anguilla anguilla,L202030A12,Recent (2021–2025),49.70244,6.47355,Syr
+Barbatula barbatula,L202030A12,Recent (2021–2025),49.70244,6.47355,Syr
+Cottus rhenanus,L202030A12,Recent (2021–2025),49.70244,6.47355,Syr
+Neogobius melanostomus,L202030A12,Recent (2021–2025),49.70244,6.47355,Syr
+Phoxinus phoxinus,L202030A12,Recent (2021–2025),49.70244,6.47355,Syr
+Salmo trutta fario,L202030A12,Recent (2021–2025),49.70244,6.47355,Syr
+Squalius cephalus,L202030A12,Recent (2021–2025),49.70244,6.47355,Syr
+Thymallus thymallus,L202030A12,Recent (2021–2025),49.70244,6.47355,Syr
+Barbatula barbatula,L202031A03,Recent (2021–2025),49.7129,6.45804,Schlammbaach (Lelligerbaach)
+Cottus rhenanus,L202031A03,Recent (2021–2025),49.7129,6.45804,Schlammbaach (Lelligerbaach)
+Phoxinus phoxinus,L202031A03,Recent (2021–2025),49.7129,6.45804,Schlammbaach (Lelligerbaach)
+Cottus rhenanus,L202032A02-1,Recent (2021–2025),49.709785,6.4292316,Wuelbertsbach
+Gasterosteus aculeatus,L202032A02-1,Recent (2021–2025),49.709785,6.4292316,Wuelbertsbach
+Salmo trutta fario,L202032A02-1,Recent (2021–2025),49.709785,6.4292316,Wuelbertsbach
+Barbatula barbatula,L202035A01-4,Recent (2021–2025),49.711376,6.3373494,Breinertbaach
+Leuciscus leuciscus,L202036A01,Recent (2021–2025),49.69462,6.38478,Fluessweilerbaach
+Barbatula barbatula,L202037A01-2,Recent (2021–2025),49.680115,6.3118443,Roudemerbaach
+Cottus rhenanus,L202037A01-2,Recent (2021–2025),49.680115,6.3118443,Roudemerbaach
+Phoxinus phoxinus,L202037A01-2,Recent (2021–2025),49.680115,6.3118443,Roudemerbaach
+Salmo trutta fario,L202037A01-2,Recent (2021–2025),49.680115,6.3118443,Roudemerbaach
+Barbatula barbatula,L203031A01-1,Recent (2021–2025),49.55325,6.330694,Ierpeldengerbach
+Gasterosteus aculeatus,L203031A01-1,Recent (2021–2025),49.55325,6.330694,Ierpeldengerbach
+Barbatula barbatula,L300030A05-1,Recent (2021–2025),49.55687,5.8553867,Chiers
+Gasterosteus aculeatus,L300030A05-1,Recent (2021–2025),49.55687,5.8553867,Chiers
+Gobio gobio,L300030A05-1,Recent (2021–2025),49.55687,5.8553867,Chiers
+Perca fluviatilis,L300030A05-1,Recent (2021–2025),49.55687,5.8553867,Chiers
+Phoxinus phoxinus,L300030A05-1,Recent (2021–2025),49.55687,5.8553867,Chiers
+Rutilus rutilus,L300030A05-1,Recent (2021–2025),49.55687,5.8553867,Chiers
+Scardinius erythrophthalmus,L300030A05-1,Recent (2021–2025),49.55687,5.8553867,Chiers
+Squalius cephalus,L300030A05-1,Recent (2021–2025),49.55687,5.8553867,Chiers
+Gasterosteus aculeatus,L300031A02,Recent (2021–2025),49.56191,5.896709,Mierbech
+Salmo trutta fario,L300032A01,Recent (2021–2025),49.52676,5.83452,Reierbaach
+Gasterosteus aculeatus,L300032A01-1,Recent (2021–2025),49.51773,5.8403,Reierbaach
+Salmo trutta fario,L300032A01-1,Recent (2021–2025),49.51773,5.8403,Reierbaach
+Alburnoides bipunctatus,L110030A11-1,Recent (2021–2025),49.95157,6.01649,Wiltz
+Anguilla anguilla,L110030A11-1,Recent (2021–2025),49.95157,6.01649,Wiltz
+Barbatula barbatula,L110030A11-1,Recent (2021–2025),49.95157,6.01649,Wiltz
+Lampetra planeri,L110031A03,Recent (2021–2025),49.99898,5.96446,Kirel
+Cottus rhenanus,L110032A01,Recent (2021–2025),49.99808,5.96392,Tettelbaach
+Lampetra planeri,L110032A01,Recent (2021–2025),49.99808,5.96392,Tettelbaach
+Lampetra planeri,L110033A01-1,Recent (2021–2025),49.98594,5.9305124,Himmelbaach / Nirterbach
+Cobitis taenia,L110033A02,Recent (2021–2025),49.96427,5.96725,Himmelbaach
+Lampetra planeri,L110033A02,Recent (2021–2025),49.96427,5.96725,Himmelbaach
+Gobio gobio,L110040A08-2,Recent (2021–2025),49.954323,6.024274,Clerve
+Rutilus rutilus,L110040A08-2,Recent (2021–2025),49.954323,6.024274,Clerve
+Barbatula barbatula,L110041A01-1,Recent (2021–2025),50.00957,6.02653,Pëntsch
+Lampetra planeri,L110042A01,Recent (2021–2025),50.01657,6.00939,Irbich
+Perca fluviatilis,L112010A07,Recent (2021–2025),49.92038,6.03213,Sûre
+Cobitis taenia,L112010A11,Recent (2021–2025),49.86291,6.11034,Sûre
+Lepomis gibbosus,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Silurus glanis,L112010A17,Recent (2021–2025),49.86867,6.26292,Sûre
+Anguilla anguilla,L112014A02,Recent (2021–2025),49.88834,5.88639,Ningserbach / Ueschdreferbach
+Cottus rhenanus,L112014A02,Recent (2021–2025),49.88834,5.88639,Ningserbach / Ueschdreferbach
+Lampetra planeri,L112015A01-1,Recent (2021–2025),49.92954,5.84378,Béiwenerbach
+Barbus barbus,L112018A01,Recent (2021–2025),49.87636,5.78306,Syrbaach
+Barbatula barbatula,P110044A03,Recent (2021–2025),50.07772,5.9148045,Trëtterbach
+Cottus rhenanus,P110044A03,Recent (2021–2025),50.07772,5.9148045,Trëtterbach
+Gobio gobio,P110044A03,Recent (2021–2025),50.07772,5.9148045,Trëtterbach
+Phoxinus phoxinus,P110044A03,Recent (2021–2025),50.07772,5.9148045,Trëtterbach
+Salmo trutta fario,P110044A03,Recent (2021–2025),50.07772,5.9148045,Trëtterbach
+Squalius cephalus,P110044A03,Recent (2021–2025),50.07772,5.9148045,Trëtterbach
+Alburnus alburnus,L100011A09,Recent (2021–2025),49.57366,6.1555443,Alzette
+Lepomis gibbosus,L100011A09,Recent (2021–2025),49.57366,6.1555443,Alzette
+Pseudorasbora parva,L100011A09,Recent (2021–2025),49.57366,6.1555443,Alzette
+Pseudorasbora parva,L100011A12A,Recent (2021–2025),49.62078,6.13219,Alzette
+Alburnus alburnus,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Cobitis taenia,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Perca fluviatilis,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Pseudorasbora parva,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Salmo trutta fario,L100011A20,Recent (2021–2025),49.81478,6.0991297,Alzette
+Barbatula barbatula,L102030A04,Recent (2021–2025),49.51218,6.0635,Kaylbach
+Neogobius melanostomus,L102030A04,Recent (2021–2025),49.51218,6.0635,Kaylbach
+Perca fluviatilis,L102030A04,Recent (2021–2025),49.51218,6.0635,Kaylbach
+Lepomis gibbosus,L103030A06,Recent (2021–2025),49.51497,6.09705,Düdelingerbach
+Oncorhynchus mykiss,L103030A06,Recent (2021–2025),49.51497,6.09705,Düdelingerbach
+Pseudorasbora parva,L103030A06,Recent (2021–2025),49.51497,6.09705,Düdelingerbach
+Salmo trutta fario,L103030A06,Recent (2021–2025),49.51497,6.09705,Düdelingerbach
+Scardinius erythrophthalmus,L103030A06,Recent (2021–2025),49.51497,6.09705,Düdelingerbach
+Gasterosteus aculeatus,L104030A11,Recent (2021–2025),49.74475,6.10364,Mamer
+Gobio gobio,L104030A11,Recent (2021–2025),49.74475,6.10364,Mamer
+Lampetra planeri,L104030A11,Recent (2021–2025),49.74475,6.10364,Mamer
+Perca fluviatilis,L104030A11,Recent (2021–2025),49.74475,6.10364,Mamer
+Scardinius erythrophthalmus,L104031A01,Recent (2021–2025),49.62778,6.02467,Faulbaach
+Neogobius melanostomus,L105030A08,Recent (2021–2025),49.67967,5.93389,Eisch
+Cottus rhenanus,L105030A12-1,Recent (2021–2025),49.75135,6.10174,Eisch
+Lepomis gibbosus,L105030A12-1,Recent (2021–2025),49.75135,6.10174,Eisch
+Leuciscus leuciscus,L105030A12-1,Recent (2021–2025),49.75135,6.10174,Eisch
+Phoxinus phoxinus,L105030A12-1,Recent (2021–2025),49.75135,6.10174,Eisch
+Rhodeus amarus,L105030A12-1,Recent (2021–2025),49.75135,6.10174,Eisch
+Gobio gobio,L105031A01,Recent (2021–2025),49.64689,5.93034,Kolerbaach
+Alburnus alburnus,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Gymnocephalus cernua,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Perca fluviatilis,L106030A12,Recent (2021–2025),49.81183,6.0924377,Attert
+Squalius cephalus,L106031A01,Recent (2021–2025),49.78097,6.02495,Viichtbaach
+Salmo trutta fario,L106033A01-1,Recent (2021–2025),49.76367,5.97668,Schwebach
+Gasterosteus aculeatus,L106034A01,Recent (2021–2025),49.81855,5.94423,Beschruederbaach
+Lampetra planeri,L106034A01,Recent (2021–2025),49.81855,5.94423,Beschruederbaach
+Lampetra planeri,L106035A01,Recent (2021–2025),49.77855,5.9351,Roudbach
+Cottus rhenanus,L106038A01,Recent (2021–2025),49.75178,5.8266,Koulbich
+Lampetra planeri,L106038A01,Recent (2021–2025),49.75178,5.8266,Koulbich
+Cottus rhenanus,L106038A02,Recent (2021–2025),49.79818,5.81005,Koulbich
+Scardinius erythrophthalmus,L106040A01,Recent (2021–2025),49.7521,5.91807,Närdenerbach
+Barbatula barbatula,L107030A09,Recent (2021–2025),49.8601,6.08006,Wark
+Salmo trutta fario,L107031A01,Recent (2021–2025),49.85521,6.04719,Fél
+Gobio gobio,L107033A01,Recent (2021–2025),49.83982,5.9928,Turelbach
+Lampetra planeri,L107033A01,Recent (2021–2025),49.83982,5.9928,Turelbach
+Squalius cephalus,L107033A01,Recent (2021–2025),49.83982,5.9928,Turelbach
+Barbatula barbatula,L108030A01,Recent (2021–2025),49.59954,6.10546,Merlerbaach
+Gobio gobio,L108031A01,Recent (2021–2025),49.5906,6.10604,Zéisséngerbaach
+Lepomis gibbosus,L109012A01,Recent (2021–2025),49.54775,6.01141,Pissbaach/Klausbaach
+Rutilus rutilus,L109012A01,Recent (2021–2025),49.54775,6.01141,Pissbaach/Klausbaach
+Scardinius erythrophthalmus,L109012A01,Recent (2021–2025),49.54775,6.01141,Pissbaach/Klausbaach
+Lampetra planeri,L110030A01,Recent (2021–2025),50.00384,5.83946,Wiltz
+Alburnoides bipunctatus,L110030A02-1,Recent (2021–2025),49.97653,5.87168,Wiltz
+Cottus rhenanus,L110030A02-1,Recent (2021–2025),49.97653,5.87168,Wiltz
+Lampetra planeri,L110030A02-1,Recent (2021–2025),49.97653,5.87168,Wiltz
+Thymallus thymallus,L110030A02-1,Recent (2021–2025),49.97653,5.87168,Wiltz
+Barbus barbus,L112010A01-1,Recent (2021–2025),49.86806,5.77355,Sûre
+Gobio gobio,L112010A01-1,Recent (2021–2025),49.86806,5.77355,Sûre
+Phoxinus phoxinus,L112010A01-1,Recent (2021–2025),49.86806,5.77355,Sûre
+Rhodeus amarus,L112010A01-1,Recent (2021–2025),49.86806,5.77355,Sûre
+Cottus rhenanus,L140031A01-2,Recent (2021–2025),49.92642,6.16267,Tandelerbach / Houschterbach
+Salmo trutta fario,L140031A01-2,Recent (2021–2025),49.92642,6.16267,Tandelerbach / Houschterbach
+Cottus rhenanus,L140032A01,Recent (2021–2025),49.92592,6.1170325,Stool
+Phoxinus phoxinus,L140032A01,Recent (2021–2025),49.92592,6.1170325,Stool
+Salmo trutta fario,L140032A01,Recent (2021–2025),49.92592,6.1170325,Stool

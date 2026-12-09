@@ -1,0 +1,52 @@
+AQUABIO LUXEMBOURG
+Research questions, results and government recommendations
+Analysis period: 2016–2024
+
+1. PROBLEM STATEMENT
+How has freshwater biodiversity changed in Luxembourg, which biological and geographical factors are associated with recorded fish diversity, and which locations should receive further monitoring?
+
+2. DATA AND METHODOLOGY
+Four public biological monitoring datasets were used: fish, macroinvertebrates, macrophytes (aquatic plants) and phytobenthos (organisms such as algae living on submerged surfaces).
+The original datasets contained 48,863 records. After removing exact duplicates and filtering to 2016–2024, 38,049 records remained. Positive measurements were treated as presence; 38 zero measurements were excluded, and repeated taxon–station–date observations were deduplicated.
+Taxon richness means the number of distinct recorded taxa, not the number of individual organisms. The four datasets were aggregated and joined by monitoring station ID and year, producing 273 matched station–year observations with no missing values or duplicate keys.
+
+3. RESEARCH QUESTIONS AND ANSWERS
+
+RQ1: How has freshwater biodiversity changed between 2016 and 2024?
+Result: Recorded fish richness generally increased with fluctuations. Macroinvertebrate richness increased until 2022 and subsequently declined. Macrophyte richness generally declined after 2018, with a slight recovery in 2024. Phytobenthos richness peaked in 2021 and subsequently declined.
+Explanation: Monitoring coverage changed between years. Average recorded richness per station provides additional context: fish reached its highest observed average in 2024, and macroinvertebrate average richness generally increased. Therefore, a decline in total recorded taxa does not necessarily mean an actual biodiversity decline.
+Evidence: Annual richness, monitoring coverage and average station-level richness charts.
+
+RQ2: Which biological and geographical factors are associated with fish biodiversity?
+Result: Spearman correlations with recorded fish-dataset richness were approximately:
+  Macrophyte richness:       +0.33
+  Phytobenthos richness:     +0.31
+  Macroinvertebrate richness:+0.27
+  Altitude:                 -0.10
+Explanation: Macrophytes had the largest observed positive association among the factors tested, closely followed by phytobenthos. Aquatic plants may provide shelter and breeding habitat; algae and invertebrates contribute to aquatic food webs. These are plausible explanations, not demonstrated mechanisms. Altitude had only a weak negative association. None of the associations was strong.
+Evidence: Spearman correlation heatmap and factor ranking chart.
+
+RQ3: Which taxa show expanding or contracting geographical distribution?
+Result: Comparing 2016–2020 with 2021–2024 at stations monitored in both periods revealed taxa with expanding and contracting recorded distribution. Signal crayfish (Pacifastacus leniusculus) showed the largest recorded expansion in the displayed chart.
+Explanation: For each taxon, the percentage of comparable stations where it was recorded was calculated for each period. The difference is expressed in percentage points. Signal crayfish is not a fish, despite appearing in the fish monitoring dataset. Its expansion warrants investigation, but the analysis does not demonstrate its impact on other species.
+Evidence: Species distribution change chart and species_distribution_changes.csv.
+
+RQ4: Where are biodiversity hotspots and potentially vulnerable locations?
+Result: The hotspot map ranks stations by combined recorded richness across all four biological groups. The monitoring priority map identifies repeatedly monitored stations with declining average recorded fish-dataset richness.
+Explanation: Each group's average station richness was min–max normalized and given equal weight in a combined score from 0 to 100. Separately, stations were classified as high priority if average richness fell by at least two taxa, moderate priority if it fell by less than two taxa, and stable or improving if it did not fall.
+Evidence: Biodiversity hotspot map, monitoring priority map, biodiversity_hotspots.csv and monitoring_priorities.csv. Exact station IDs and category counts should be taken from the exported tables rather than estimated from screenshots.
+
+RQ5: How can these findings support government decisions?
+Result: The project provides a location-based screening tool for targeted freshwater biodiversity monitoring.
+Recommended actions:
+- Investigate high-priority stations through repeat ecological surveys and water-quality measurements.
+- Continue monitoring moderate-priority stations and protect valuable habitats where appropriate.
+- Investigate the spread of signal crayfish and verify its conservation or invasive status using authoritative species lists.
+- Assess aquatic vegetation and habitat restoration opportunities.
+- Standardize sampling methods and frequency to improve comparisons over time.
+
+4. LIMITATIONS
+Recorded presence does not measure population size; non-detection does not establish absence. The two comparison periods differ in duration and may differ in sampling effort. Sampling days were calculated but not used to adjust the reported correlations. Repeated observations at stations were not statistically controlled. The fish dataset contains non-fish taxa, so its richness should be described as fish-monitoring taxon richness until those records are separated. Climate, pollution and water chemistry were not directly evaluated. Official endangered or invasive classifications were not verified. Equal score weights and the two-taxa threshold are exploratory project choices, not official ecological standards. Low richness does not necessarily indicate poor ecological health.
+
+5. CONCLUSION
+AquaBio Luxembourg integrates four open biological datasets into an interpretable decision-support workflow. It identifies recorded biodiversity patterns, ecological associations, changes in taxon distribution and candidate locations for further monitoring. The findings support prioritization of investigations, rather than definitive diagnoses of ecological threats or their causes.

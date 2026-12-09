@@ -1,0 +1,90 @@
+AQUABIO LUXEMBOURG
+FINAL ECOLOGICAL ATTENTION ANALYSIS
+Study period: 2015–2025
+
+Biological groups:
+Fish, Macroinvertebrates, Macrophytes, Phytobenthos
+
+Historical period: 2015–2020
+Recent period: 2021–2025
+
+Total monitoring stations: 341
+Stations with valid map coordinates: 341
+Stations with all four comparable groups: 37
+Stations with no comparable groups: 258
+Total ecological warning locations: 58
+Multiple-group warning locations: 28
+
+ATTENTION CLASSIFICATION:
+Higher ecological attention: 11 stations (3.23%)
+Increased ecological attention: 17 stations (4.99%)
+Preliminary warning: 30 stations (8.80%)
+No decline detected: 3 stations (0.88%)
+Insufficient evidence: 280 stations (82.11%)
+
+BIOLOGICAL GROUP RESULTS:
+Fish: 24 declining stations out of 58 comparable stations.
+Macroinvertebrates: 8 declining stations out of 49 comparable stations.
+Macrophytes: 45 declining stations out of 55 comparable stations.
+Phytobenthos: 21 declining stations out of 66 comparable stations.
+
+RIVERS WITH WARNING LOCATIONS:
+Alzette: 5 warning locations out of 24 stations.
+Sûre: 4 warning locations out of 23 stations.
+Gouschtengerbach: 2 warning locations out of 2 stations.
+Attert: 2 warning locations out of 14 stations.
+Koulbich: 2 warning locations out of 2 stations.
+Pëntsch: 2 warning locations out of 3 stations.
+Kirel: 2 warning locations out of 2 stations.
+Eisch: 2 warning locations out of 6 stations.
+Mëchelbaach: 2 warning locations out of 2 stations.
+Wiltz: 2 warning locations out of 14 stations.
+Dirbech: 1 warning locations out of 2 stations.
+Fräsbach: 1 warning locations out of 5 stations.
+Himmelbaach: 1 warning locations out of 2 stations.
+Himmelbaach / Nirterbach: 1 warning locations out of 1 stations.
+Aeschbach: 1 warning locations out of 1 stations.
+Bibeschbach: 1 warning locations out of 1 stations.
+Irbich: 1 warning locations out of 1 stations.
+Kolerbaach: 1 warning locations out of 1 stations.
+Roudbach: 1 warning locations out of 1 stations.
+Schlirbech: 1 warning locations out of 4 stations.
+Rebich/Nouthemerbach: 1 warning locations out of 3 stations.
+Schwebach: 1 warning locations out of 1 stations.
+Schlenner: 1 warning locations out of 2 stations.
+Syrbaach: 1 warning locations out of 1 stations.
+Viichtbaach: 1 warning locations out of 1 stations.
+Wark: 1 warning locations out of 5 stations.
+Wemperbach: 1 warning locations out of 1 stations.
+Wemperbaach: 1 warning locations out of 5 stations.
+Tettelbaach: 1 warning locations out of 1 stations.
+Turelbach: 1 warning locations out of 3 stations.
+Woltz: 1 warning locations out of 6 stations.
+Schrondweilerbaach: 1 warning locations out of 1 stations.
+Merlerbaach: 1 warning locations out of 1 stations.
+Mamer: 1 warning locations out of 6 stations.
+Düdelingerbach: 1 warning locations out of 1 stations.
+Faulbaach: 1 warning locations out of 2 stations.
+Clerve: 1 warning locations out of 14 stations.
+Mess: 1 warning locations out of 6 stations.
+Pall: 1 warning locations out of 1 stations.
+Ningserbach / Ueschdreferbach: 1 warning locations out of 1 stations.
+Fél: 1 warning locations out of 2 stations.
+Drosbech: 1 warning locations out of 1 stations.
+Grouf: 1 warning locations out of 1 stations.
+
+RECOMMENDATIONS:
+Investigate locations with multiple biological decline signals.
+Repeat sampling at preliminary warning locations.
+Improve comparable data collection where evidence is limited.
+
+LIMITATIONS:
+Recorded richness is not equivalent to true biodiversity.
+The historical and recent periods have unequal durations.
+Sampling effort and detection probability may differ.
+Sampling effort is reported but not statistically adjusted.
+Missing observations do not establish species absence.
+Small negative changes may reflect natural variability.
+Monitoring coverage assumes annual monitoring of all groups.
+The classifications are exploratory and not official standards.
+The analysis does not establish causes of ecological decline.

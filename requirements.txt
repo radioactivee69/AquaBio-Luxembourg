@@ -1,0 +1,11 @@
+# Python dependencies imported by NEWGEOTECH.ipynb.
+# Run the original upload and download cells in Google Colab.
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+statsmodels
+plotly>=6
+geopandas
+ipython

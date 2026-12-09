@@ -1,0 +1,25 @@
+RQ1: Freshwater Fish Distribution (2015–2025)
+
+Total fish taxa: 34
+Total stations with fish presence: 191
+Historical monitoring stations: 138
+Recent monitoring stations: 161
+Comparable monitoring stations: 108
+
+Taxa with recorded expansion: 19
+Taxa with recorded contraction: 12
+Taxa with unchanged station counts: 3
+
+Stations with increasing mean richness: 47
+Stations with decreasing mean richness: 38
+Stations with unchanged mean richness: 23
+Largest recorded expansion: Pseudorasbora parva (+7.41 pp)
+Largest recorded contraction: Chondrostoma nasus (-5.56 pp)
+
+LIMITATIONS:
+The historical period contains six years and the recent period contains five years.
+Sampling frequency and detection probability may differ.
+Missing observations do not establish species absence.
+Unchanged station counts do not guarantee unchanged locations.
+Station richness comparisons use years with positive fish records.
+Recorded distribution changes do not establish population decline.

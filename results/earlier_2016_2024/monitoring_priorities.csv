@@ -1,0 +1,107 @@
+station_id,2016-2020,2021-2024,richness_change,river,latitude,longitude,monitoring_priority
+L100011A04,6.0,8.0,2.0,Alzette,49.51338,6.047139,Stable or Improving
+L100011A09,8.0,9.0,1.0,Alzette,49.57366,6.1555443,Stable or Improving
+L100011A12A,7.5,9.0,1.5,Alzette,49.62078,6.13219,Stable or Improving
+L100011A16-1,9.5,14.0,4.5,Alzette,49.74706,6.1082163,Stable or Improving
+L100011A20,11.0,13.0,2.0,Alzette,49.81478,6.0991297,Stable or Improving
+L100011A21,12.5,16.0,3.5,Alzette,49.84541,6.10589,Stable or Improving
+L101030A09,4.0,7.0,3.0,Mess,49.5221,6.03625,Stable or Improving
+L101530A01,1.0,1.0,0.0,Drosbech,49.575317,6.152336,Stable or Improving
+L102030A04,1.0,1.0,0.0,Kaylbach,49.51218,6.0635,Stable or Improving
+L103030A06,4.5,5.0,0.5,Düdelingerbach,49.51497,6.09705,Stable or Improving
+L104030A11,6.5,10.0,3.5,Mamer,49.74475,6.10364,Stable or Improving
+L104031A01,2.0,2.0,0.0,Faulbaach,49.62778,6.02467,Stable or Improving
+L104032A01,3.5,4.0,0.5,Kielbaach,49.64184,6.04349,Stable or Improving
+L105030A08,5.0,6.0,1.0,Eisch,49.67967,5.93389,Stable or Improving
+L105030A12-1,10.0,7.0,-3.0,Eisch,49.75135,6.10174,High Priority
+L105031A01,4.5,3.0,-1.5,Kolerbaach,49.64689,5.93034,Moderate Priority
+L105530A03,3.5,3.5,0.0,Schrondweilerbaach,49.79799,6.13625,Stable or Improving
+L106030A02-2,7.0,7.5,0.5,Attert,49.76229,5.88045,Stable or Improving
+L106030A12,12.0,13.0,1.0,Attert,49.81183,6.0924377,Stable or Improving
+L106031A01,3.5,3.5,0.0,Viichtbaach,49.78097,6.02495,Stable or Improving
+L106032A01,5.0,4.0,-1.0,Aeschbach,49.77482,6.01094,Moderate Priority
+L106033A01-1,4.0,3.0,-1.0,Schwebach,49.76367,5.97668,Moderate Priority
+L106034A01,2.5,2.0,-0.5,Beschruederbaach,49.81855,5.94423,Moderate Priority
+L106034A01-2,1.5,1.0,-0.5,Beschruederbaach,49.82664,5.93293,Moderate Priority
+L106035A01,6.0,4.0,-2.0,Roudbach,49.77855,5.9351,High Priority
+L106036A01,6.0,6.0,0.0,Pall,49.76484,5.91692,Stable or Improving
+L106037A01,3.0,4.5,1.5,Fräsbach,49.76517,5.88071,Stable or Improving
+L106038A01,5.0,3.0,-2.0,Koulbich,49.75178,5.8266,High Priority
+L106038A02,2.5,1.0,-1.5,Koulbich,49.79818,5.81005,Moderate Priority
+L106039A01,2.0,1.0,-1.0,Rebich/Nouthemerbach,49.80844,5.78365,Moderate Priority
+L106040A01,1.0,5.0,4.0,Närdenerbach,49.7521,5.91807,Stable or Improving
+L106057A01,1.0,1.0,0.0,Hueschterbaach,49.80952,5.90583,Stable or Improving
+L106057A01-1,1.0,1.0,0.0,Hueschterbaach,49.80715,5.8989663,Stable or Improving
+L107030A09,7.0,7.0,0.0,Wark,49.8601,6.08006,Stable or Improving
+L107031A01,4.0,2.0,-2.0,Fél,49.85521,6.04719,High Priority
+L107032A01,5.0,3.0,-2.0,Mëchelbaach,49.84761,6.03525,High Priority
+L107032A02,1.0,3.0,2.0,Mëchelbaach,49.86334,5.99305,Stable or Improving
+L107033A01,2.0,5.0,3.0,Turelbach,49.83982,5.9928,Stable or Improving
+L107033A01-1,7.0,8.0,1.0,Turelbach,49.84691,5.9865274,Stable or Improving
+L108030A01,1.0,1.0,0.0,Merlerbaach,49.59954,6.10546,Stable or Improving
+L108031A01,1.0,1.0,0.0,Zéisséngerbaach,49.5906,6.10604,Stable or Improving
+L108032A01,2.0,1.5,-0.5,Grouf,49.59932,6.06886,Moderate Priority
+L109011A01,2.5,2.0,-0.5,Bibeschbach,49.53435,6.1130075,Moderate Priority
+L109012A01,5.5,4.0,-1.5,Pissbaach/Klausbaach,49.54775,6.01141,Moderate Priority
+L110030A01,6.0,6.0,0.0,Wiltz,50.00384,5.83946,Stable or Improving
+L110030A02-1,8.0,5.0,-3.0,Wiltz,49.97653,5.87168,High Priority
+L110030A11-1,9.0,9.0,0.0,Wiltz,49.95157,6.01649,Stable or Improving
+L110030A12,6.0,9.5,3.5,Wiltz,49.92391,6.04933,Stable or Improving
+L110031A02,6.0,6.0,0.0,Kirel,49.96821,5.972315,Stable or Improving
+L110031A03,4.5,4.5,0.0,Kirel,49.99898,5.96446,Stable or Improving
+L110032A01,5.0,3.5,-1.5,Tettelbaach,49.99808,5.96392,Moderate Priority
+L110033A01-1,2.5,3.0,0.5,Himmelbaach / Nirterbach,49.98594,5.9305124,Stable or Improving
+L110033A02,8.5,7.0,-1.5,Himmelbaach ,49.96427,5.96725,Moderate Priority
+L110034A01,6.5,5.0,-1.5,Wemperbach,50.00396,5.83953,Moderate Priority
+L110040A02-1,10.0,10.0,0.0,Woltz,50.0954,6.01644,Stable or Improving
+L110040A08-2,9.0,9.0,0.0,Clerve,49.954323,6.024274,Stable or Improving
+L110041A01-1,1.5,3.5,2.0,Pëntsch,50.00957,6.02653,Stable or Improving
+L110042A01,5.0,6.0,1.0,Irbich,50.01657,6.00939,Stable or Improving
+L110043A02,5.0,5.0,0.0,Wemperbaach,50.0971,6.02774,Stable or Improving
+L112010A01-1,11.0,9.0,-2.0,Sûre,49.86806,5.77355,High Priority
+L112010A02-1,14.0,14.0,0.0,Sûre,49.87424,5.79548,Stable or Improving
+L112010A07,8.0,10.0,2.0,Sûre,49.92038,6.03213,Stable or Improving
+L112010A11,10.0,12.0,2.0,Sûre,49.86291,6.11034,Stable or Improving
+L112010A17,11.5,20.333333333333332,8.833333333333332,Sûre,49.86867,6.26292,Stable or Improving
+L112010A19,15.0,9.5,-5.5,Sûre,49.83373,6.38402,High Priority
+L112011A01,4.5,3.0,-1.5,Schlenner,49.9347,6.06806,Moderate Priority
+L112012A01,2.0,3.5,1.5,Schlirbech,49.90561,5.95397,Stable or Improving
+L112013A01,3.0,2.5,-0.5,Dirbech,49.84771,6.03524,Moderate Priority
+L112014A02,3.5,3.0,-0.5,Ningserbach / Ueschdreferbach,49.88834,5.88639,Moderate Priority
+L112015A01-1,4.0,4.0,0.0,Béiwenerbach,49.92954,5.84378,Stable or Improving
+L112018A01,8.0,7.0,-1.0,Syrbaach,49.87636,5.78306,Moderate Priority
+L122020A01,11.0,11.0,0.0,Our,50.13501,6.13771,Stable or Improving
+L122020A01-2,10.5,10.0,-0.5,Our,50.10286,6.12977,Moderate Priority
+L122020A05,14.0,13.0,-1.0,Our,50.00279,6.14666,Moderate Priority
+L122020A07-2,10.0,18.0,8.0,Our,49.87694,6.28448,Stable or Improving
+L122022A01-1,2.0,2.0,0.0,Schibech,50.154465,6.1131654,Stable or Improving
+L140030A01-1,4.0,2.0,-2.0,Blees,49.91895,6.11653,High Priority
+L140030A07,6.0,4.0,-2.0,Blees,49.872868,6.1891575,High Priority
+L140031A01-1,2.0,4.0,2.0,Tandelerbach / Houschterbach,49.88969,6.18211,Stable or Improving
+L140033A01,3.0,4.0,1.0,Tirelbaach,49.86412,6.17704,Stable or Improving
+L141030A13-1,4.0,4.0,0.0,Ernz Blanche,49.86252,6.26569,Stable or Improving
+L144030A03,1.0,1.0,0.0,Ernz Noire,49.70129,6.26024,Stable or Improving
+L144030A09-1,3.5,5.0,1.5,Ernz Noire,49.82967,6.32974,Stable or Improving
+L144032A01-1,2.0,2.0,0.0,Consdreferbach,49.78817,6.31722,Stable or Improving
+L145030A01-1,2.0,2.0,0.0,Lauterbuererbach,49.79894,6.3903,Stable or Improving
+L146030A01,3.0,4.0,1.0,Alewerbaach/ Osweilerbach,49.80832,6.42856,Stable or Improving
+L147030A01,4.0,3.0,-1.0,Girsterbach,49.77198,6.51105,Moderate Priority
+L148030A01,1.0,1.0,0.0,Sernigerbach,49.72291,6.48452,Stable or Improving
+L200030A11-1,9.0,4.0,-5.0,Gander,49.4828,6.29596,High Priority
+L200031A01,5.0,4.0,-1.0,Briedemsbach,49.52385,6.22092,Moderate Priority
+L201030A06,3.0,4.0,1.0,Lenningerbach,49.60473,6.37984,Stable or Improving
+L201031A01,2.5,3.0,0.5,Gouschtengerbach,49.61062,6.37552,Stable or Improving
+L202030A08-1,6.0,6.0,0.0,Syr,49.68774,6.33891,Stable or Improving
+L202030A12,6.0,9.0,3.0,Syr,49.70244,6.47355,Stable or Improving
+L202031A03,3.0,3.0,0.0,Schlammbaach (Lelligerbaach),49.7129,6.45804,Stable or Improving
+L202032A02-1,3.0,3.0,0.0,Wuelbertsbach,49.709785,6.4292316,Stable or Improving
+L202033A02,4.0,5.0,1.0,Biwerbach,49.69995,6.38374,Stable or Improving
+L202035A01-4,3.0,3.5,0.5,Breinertbaach,49.711376,6.3373494,Stable or Improving
+L202036A01,4.0,4.5,0.5,Fluessweilerbaach,49.69462,6.38478,Stable or Improving
+L202037A01-2,4.0,5.0,1.0,Roudemerbaach,49.680115,6.3118443,Stable or Improving
+L203031A01-1,1.5,2.0,0.5,Ierpeldengerbach,49.55325,6.330694,Stable or Improving
+L300030A05-1,2.0,8.0,6.0,Chiers,49.55687,5.8553867,Stable or Improving
+L300031A02,3.5,1.0,-2.5,Mierbech,49.56191,5.896709,High Priority
+L300032A01,2.0,2.0,0.0,Reierbaach,49.52676,5.83452,Stable or Improving
+L300032A01-1,1.0,2.0,1.0,Reierbaach,49.51773,5.8403,Stable or Improving
+P110044A03,4.0,6.0,2.0,Trëtterbach,50.07772,5.9148045,Stable or Improving
