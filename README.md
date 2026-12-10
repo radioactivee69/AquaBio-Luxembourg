@@ -13,7 +13,7 @@ A freshwater biodiversity project from Luxembourg’s 2026 Open Data × Biodiver
 | [results/](results/) | Fish results, ecological attention findings recovered from notebook output, a filtered dashboard export, and earlier analysis tables |
 | [presentation/](presentation/) | Original [final presentation PDF](presentation/Luxembourg_Fish_Diversity_.pdf) |
 
-Download the interactive HTML files and open them in a browser. Basemap tiles may require internet access. Start with the [updated dashboard](interactive_maps/ecological_attention_2015_2025/AquaBio_Updated_Interactive_Dashboard.html).
+[Open the interactive AquaBio dashboard](https://radioactivee69.github.io/AquaBio-Luxembourg/interactive_maps/ecological_attention_2015_2025/AquaBio_Updated_Interactive_Dashboard.html)
 
 ## Research questions and methods
 
