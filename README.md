@@ -11,7 +11,7 @@ A freshwater biodiversity project from Luxembourg’s 2026 Open Data × Biodiver
 | [figures/](figures/) | Fish distribution and ecological attention figures for 2015–2025, plus earlier figures |
 | [interactive_maps/](interactive_maps/) | Original Plotly maps and both versions of the ecological attention dashboard |
 | [results/](results/) | Fish results, ecological attention findings recovered from notebook output, a filtered dashboard export, and earlier analysis tables |
-| [presentation/](presentation/) | Original [final presentation PDF](presentation/Luxembourg_Fish_Diversity_Final.pdf) |
+| [presentation/](presentation/) | Original [final presentation PDF](presentation/Luxembourg_Fish_Diversity_.pdf) |
 
 Download the interactive HTML files and open them in a browser. Basemap tiles may require internet access. Start with the [updated dashboard](interactive_maps/ecological_attention_2015_2025/AquaBio_Updated_Interactive_Dashboard.html).
 
